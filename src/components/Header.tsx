@@ -19,7 +19,7 @@ export function Header() {
 
   return (
     <header className="sticky top-4 z-50 w-full">
-      <div className="container mx-auto flex h-16 max-w-5xl items-center justify-between px-4 bg-secondary/95 backdrop-blur supports-[backdrop-filter]:bg-secondary/60 border rounded-full">
+      <div className="container mx-auto flex h-16 max-w-5xl items-center justify-between px-4 bg-secondary/95 backdrop-blur supports-[backdrop-filter]:bg-secondary/60 border border-gray-300 rounded-full">
         <Link href="/" className="flex items-center text-2xl font-bold text-foreground">
           Grow Media
         </Link>
