@@ -1,11 +1,10 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
-import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import { services, testimonials, teamMembers } from "@/lib/data";
-import type { Service, Testimonial, TeamMember } from "@/lib/types";
+import { services, teamMembers } from "@/lib/data";
+import type { Service, TeamMember } from "@/lib/types";
 import { ContactForm } from "@/components/ContactForm";
 import { Mail, Phone, MapPin } from "lucide-react";
 
@@ -38,7 +37,7 @@ function AboutSection() {
                         Get to know the story, values, and people that make Grow Media a trusted partner for brands worldwide.
                     </p>
                 </div>
-                <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
+                <div className="grid md:grid-cols-2 gap-12 items-center">
                     <div>
                         <h3 className="text-2xl md:text-3xl font-bold text-primary mb-4">Our Mission</h3>
                         <p className="text-lg text-muted-foreground mb-4">
@@ -51,27 +50,6 @@ function AboutSection() {
                     <div className="relative h-80 rounded-lg overflow-hidden">
                         <Image src="https://placehold.co/800x600.png" alt="Our mission" layout="fill" objectFit="cover" data-ai-hint="team collaboration" />
                     </div>
-                </div>
-                 <div className="text-center mb-12">
-                    <h3 className="text-2xl md:text-3xl font-bold text-primary">Meet Our Team</h3>
-                    <p className="text-md md:text-lg text-muted-foreground mt-2 max-w-2xl mx-auto">
-                        The creative minds and strategic thinkers dedicated to growing your brand.
-                    </p>
-                </div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                    {teamMembers.map((member: TeamMember) => (
-                        <Card key={member.name} className="text-center">
-                            <CardContent className="p-6">
-                                <Avatar className="w-32 h-32 mx-auto mb-4 border-4 border-accent">
-                                    <AvatarImage src={member.avatar} alt={member.name} data-ai-hint="portrait professional" />
-                                    <AvatarFallback>{member.name.substring(0,2)}</AvatarFallback>
-                                </Avatar>
-                                <h3 className="text-xl font-bold text-primary">{member.name}</h3>
-                                <p className="text-accent font-medium mb-2">{member.role}</p>
-                                <p className="text-muted-foreground text-sm">{member.bio}</p>
-                            </CardContent>
-                        </Card>
-                    ))}
                 </div>
             </div>
         </section>
@@ -109,42 +87,23 @@ function ServicesSection() {
 }
 
 function ClientsSection() {
+  const clients = ["DAN"];
   return (
     <section id="clients" className="py-16 md:py-24">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-primary">What Our Clients Say</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-primary">Clients</h2>
           <p className="text-md md:text-lg text-muted-foreground mt-2">
-            Real stories from partners we've helped to grow.
+            we have worked for
           </p>
         </div>
-        <Carousel opts={{ align: "start", loop: true, }} className="w-full max-w-4xl mx-auto">
-          <CarouselContent>
-            {testimonials.map((testimonial: Testimonial, index: number) => (
-              <CarouselItem key={index}>
-                <div className="p-2">
-                  <Card className="bg-background p-8 text-center">
-                    <CardContent className="p-0">
-                      <p className="text-lg italic text-foreground mb-6">"{testimonial.quote}"</p>
-                      <div className="flex items-center justify-center">
-                         <Avatar>
-                           <AvatarImage src={testimonial.avatar} alt={testimonial.name} data-ai-hint="portrait" />
-                           <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
-                         </Avatar>
-                         <div className="ml-4 text-left">
-                           <p className="font-semibold text-primary">{testimonial.name}</p>
-                           <p className="text-sm text-muted-foreground">{testimonial.title}</p>
-                         </div>
-                      </div>
-                    </CardContent>
-                  </Card>
-                </div>
-              </CarouselItem>
-            ))}
-          </CarouselContent>
-          <CarouselPrevious />
-          <CarouselNext />
-        </Carousel>
+        <div className="flex justify-center items-center flex-wrap gap-8">
+          {clients.map(client => (
+            <div key={client} className="text-4xl font-bold text-muted-foreground grayscale hover:grayscale-0 transition-all duration-300">
+              {client}
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );
