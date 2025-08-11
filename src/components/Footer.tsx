@@ -12,8 +12,8 @@ export function Footer() {
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           <div className="space-y-4">
-            <Link href="/" className="flex items-center text-2xl font-bold text-foreground">
-               Grow Media
+            <Link href="/" className="flex items-center">
+               <Image src="/logo.png" alt="Grow Media Logo" width={140} height={35} />
             </Link>
             <p className="text-muted-foreground">We blend creativity with strategy to elevate your social media presence.</p>
             <div className="flex space-x-4">
