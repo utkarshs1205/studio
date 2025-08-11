@@ -2,11 +2,10 @@ import { TrendingUp, PenTool, DollarSign, Users, BarChart2, Megaphone } from 'lu
 import type { Service, Testimonial, TeamMember, CaseStudy, BlogPost, NavItem } from './types';
 
 export const navItems: NavItem[] = [
-  { title: 'About', href: '/about' },
-  { title: 'Services', href: '/services' },
-  { title: 'Case Studies', href: '/case-studies' },
-  { title: 'Blog', href: '/blog' },
-  { title: 'Contact', href: '/contact' },
+  { title: 'About', href: '#about' },
+  { title: 'Services', href: '#services' },
+  { title: 'Clients', href: '#clients' },
+  { title: 'Contact', href: '#contact' },
 ];
 
 export const services: Service[] = [

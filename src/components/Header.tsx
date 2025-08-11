@@ -14,6 +14,8 @@ export function Header() {
   const [isOpen, setIsOpen] = useState(false);
   const pathname = usePathname();
 
+  const isHome = pathname === '/';
+
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
@@ -25,10 +27,10 @@ export function Header() {
           {navItems.map((item: NavItem) => (
             <Link
               key={item.title}
-              href={item.href}
+              href={isHome ? item.href : `/${item.href}`}
               className={cn(
                 "text-sm font-medium transition-colors hover:text-accent",
-                pathname === item.href ? "text-accent" : "text-muted-foreground"
+                 "text-muted-foreground"
               )}
             >
               {item.title}
@@ -37,7 +39,7 @@ export function Header() {
         </nav>
         <div className="hidden md:block">
           <Button asChild className="bg-primary hover:bg-primary/90 text-primary-foreground">
-            <Link href="/contact">Book a Free Call</Link>
+            <Link href={isHome ? "#contact" : "/#contact"}>Book a Free Call</Link>
           </Button>
         </div>
         <div className="md:hidden">
@@ -64,11 +66,11 @@ export function Header() {
                   {navItems.map((item: NavItem) => (
                     <Link
                       key={item.title}
-                      href={item.href}
+                      href={isHome ? item.href : `/${item.href}`}
                       onClick={() => setIsOpen(false)}
                       className={cn(
                         "text-lg font-medium transition-colors hover:text-accent",
-                        pathname === item.href ? "text-accent" : "text-foreground"
+                        "text-foreground"
                       )}
                     >
                       {item.title}
@@ -77,7 +79,7 @@ export function Header() {
                 </nav>
                 <div className="mt-auto">
                     <Button asChild className="w-full" size="lg">
-                        <Link href="/contact" onClick={() => setIsOpen(false)}>Book a Free Strategy Call</Link>
+                        <Link href={isHome ? "#contact" : "/#contact"} onClick={() => setIsOpen(false)}>Book a Free Strategy Call</Link>
                     </Button>
                 </div>
               </div>

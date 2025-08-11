@@ -27,7 +27,7 @@ export function Footer() {
             <ul className="space-y-2">
               {navItems.map((item: NavItem) => (
                 <li key={item.title}>
-                  <Link href={item.href} className="text-muted-foreground hover:text-accent">{item.title}</Link>
+                  <Link href={`/${item.href}`} className="text-muted-foreground hover:text-accent">{item.title}</Link>
                 </li>
               ))}
             </ul>
