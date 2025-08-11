@@ -19,9 +19,9 @@ export function Header() {
 
   return (
     <header className="sticky top-4 z-50 w-full">
-      <div className="container mx-auto flex h-16 items-center justify-between px-4 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 border rounded-full">
-        <Link href="/" className="flex items-center">
-          <Image src="/logo.png" alt="Grow Media Logo" width={120} height={50} priority />
+      <div className="container mx-auto flex h-16 max-w-5xl items-center justify-between px-4 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 border rounded-full">
+        <Link href="/" className="flex items-center text-2xl font-bold text-primary">
+          Grow Media
         </Link>
         <nav className="hidden md:flex items-center gap-6">
           {navItems.map((item: NavItem) => (
@@ -53,8 +53,8 @@ export function Header() {
             <SheetContent side="right">
               <div className="flex flex-col h-full">
                 <div className="flex justify-between items-center border-b pb-4 mb-4">
-                  <Link href="/" className="flex items-center" onClick={() => setIsOpen(false)}>
-                     <Image src="/logo.png" alt="Grow Media Logo" width={120} height={50} />
+                  <Link href="/" className="flex items-center text-2xl font-bold text-primary" onClick={() => setIsOpen(false)}>
+                     Grow Media
                   </Link>
                   <Button variant="ghost" size="icon" onClick={() => setIsOpen(false)}>
                     <X className="h-6 w-6" />
