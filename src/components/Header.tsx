@@ -17,8 +17,8 @@ export function Header() {
   const isHome = pathname === '/';
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container mx-auto flex h-16 items-center justify-between px-4">
+    <header className="sticky top-4 z-50 w-full">
+      <div className="container mx-auto flex h-16 items-center justify-between px-4 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 border rounded-full">
         <Link href="/" className="flex items-center gap-2 font-bold text-lg text-primary">
           <BotMessageSquare className="h-6 w-6 text-accent" />
           <span>Grow Media</span>
