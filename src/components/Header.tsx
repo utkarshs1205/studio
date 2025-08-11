@@ -56,7 +56,7 @@ export function Header() {
               </SheetHeader>
               <div className="flex flex-col h-full">
                 <div className="flex justify-between items-center border-b pb-4 mb-4">
-                  <Link href="/" className="flex items-center text-2xl font-bold text-primary" onClick={() => setIsOpen(false)}>
+                  <Link href="/" className="flex items-center" onClick={() => setIsOpen(false)}>
                      <Image src="/logo.png" alt="Grow Media Logo" width={140} height={35} />
                   </Link>
                   <Button variant="ghost" size="icon" onClick={() => setIsOpen(false)}>
