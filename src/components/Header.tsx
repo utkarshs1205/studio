@@ -19,7 +19,7 @@ export function Header() {
 
   return (
     <header className="sticky top-4 z-50 w-full">
-      <div className="container mx-auto flex h-16 max-w-5xl items-center justify-between px-4 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 border rounded-full">
+      <div className="container mx-auto flex h-16 max-w-5xl items-center justify-between px-4 bg-secondary/95 backdrop-blur supports-[backdrop-filter]:bg-secondary/60 border rounded-full">
         <Link href="/" className="flex items-center text-2xl font-bold text-primary">
           Grow Media
         </Link>
@@ -29,7 +29,7 @@ export function Header() {
               key={item.title}
               href={isHome ? item.href : `/${item.href}`}
               className={cn(
-                "text-sm font-medium transition-colors hover:text-accent",
+                "text-sm font-medium transition-colors hover:text-accent-foreground",
                  "text-muted-foreground"
               )}
             >
@@ -68,7 +68,7 @@ export function Header() {
                       href={isHome ? item.href : `/${item.href}`}
                       onClick={() => setIsOpen(false)}
                       className={cn(
-                        "text-lg font-medium transition-colors hover:text-accent",
+                        "text-lg font-medium transition-colors hover:text-accent-foreground",
                         "text-foreground"
                       )}
                     >

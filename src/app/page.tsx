@@ -11,15 +11,15 @@ import { Mail, Phone, MapPin } from "lucide-react";
 
 function HeroSection() {
   return (
-    <section className="py-20 md:py-32 bg-secondary">
+    <section className="py-20 md:py-32 bg-background">
       <div className="container mx-auto text-center px-4">
-        <h1 className="text-4xl md:text-6xl font-extrabold text-primary tracking-tight mb-6">
+        <h1 className="text-4xl md:text-6xl font-extrabold text-primary-foreground tracking-tight mb-6">
           We Grow Brands Online.
         </h1>
         <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mb-8">
           Welcome to Grow Media, where we blend creativity with strategy to elevate your social media presence. Let's build something amazing together.
         </p>
-        <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground transition-transform duration-300 hover:scale-105">
+        <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground transition-transform duration-300 hover:scale-105">
           <Link href="#contact">Book a Free Strategy Call</Link>
         </Button>
       </div>
@@ -32,14 +32,14 @@ function AboutSection() {
         <section id="about" className="py-16 md:py-24">
             <div className="container mx-auto px-4">
                 <div className="text-center mb-12">
-                    <h2 className="text-3xl md:text-4xl font-bold text-primary">About Us</h2>
+                    <h2 className="text-3xl md:text-4xl font-bold text-primary-foreground">About Us</h2>
                      <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mt-4">
                         Get to know the story, values, and people that make Grow Media a trusted partner for brands worldwide.
                     </p>
                 </div>
                 <div className="grid md:grid-cols-2 gap-12 items-center">
                     <div>
-                        <h3 className="text-2xl md:text-3xl font-bold text-primary mb-4">Our Mission</h3>
+                        <h3 className="text-2xl md:text-3xl font-bold text-primary-foreground mb-4">Our Mission</h3>
                         <p className="text-lg text-muted-foreground mb-4">
                             Our mission is to empower brands to connect with their audiences in meaningful ways. We believe in the power of social media to build communities, drive growth, and create lasting impact. We are more than just a marketing agency; we are your dedicated partners in the digital world.
                         </p>
@@ -61,19 +61,19 @@ function ServicesSection() {
     <section id="services" className="py-16 md:py-24 bg-secondary">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-primary">Our Services</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-primary-foreground">Our Services</h2>
           <p className="text-md md:text-lg text-muted-foreground mt-2 max-w-2xl mx-auto">
             A complete suite of social media solutions designed to help your brand thrive in the digital landscape.
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service: Service, index: number) => (
-            <Card key={service.title} className="flex flex-col text-center items-center p-8 border-2 hover:border-accent hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
-              <div className="p-5 bg-accent/10 rounded-full mb-5 transition-transform duration-300 group-hover:scale-110">
-                <service.icon className="w-10 h-10 text-accent" />
+            <Card key={service.title} className="flex flex-col text-center items-center p-8 border-2 hover:border-primary hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 bg-background">
+              <div className="p-5 bg-primary/10 rounded-full mb-5 transition-transform duration-300 group-hover:scale-110">
+                <service.icon className="w-10 h-10 text-primary-foreground" />
               </div>
               <CardHeader className="p-0">
-                <CardTitle className="text-2xl font-bold text-primary">{service.title}</CardTitle>
+                <CardTitle className="text-2xl font-bold text-primary-foreground">{service.title}</CardTitle>
               </CardHeader>
               <CardContent className="p-0 mt-4 flex-grow">
                 <p className="text-muted-foreground leading-relaxed">{service.description}</p>
@@ -97,7 +97,7 @@ function ClientsSection() {
     <section id="clients" className="py-16 md:py-24">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-primary">Clients</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-primary-foreground">Clients</h2>
           <p className="text-md md:text-lg text-muted-foreground mt-2">
             We have worked for
           </p>
@@ -108,7 +108,7 @@ function ClientsSection() {
               <div className="relative w-48 h-36 rounded-lg overflow-hidden bg-white shadow-md p-4 flex items-center justify-center">
                  <Image src={client.logo} alt={`${client.name} logo`} width={160} height={120} objectFit="contain" data-ai-hint={client.hint}/>
               </div>
-              <p className="font-semibold text-primary">{client.name}</p>
+              <p className="font-semibold text-primary-foreground">{client.name}</p>
             </div>
           ))}
         </div>
@@ -123,39 +123,39 @@ function ContactSection() {
     <section id="contact" className="py-16 md:py-24 bg-secondary">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-primary">Let's Talk</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-primary-foreground">Let's Talk</h2>
           <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
             Have a project in mind or just want to say hello? We'd love to hear from you.
           </p>
         </div>
         <div className="grid md:grid-cols-2 gap-16 items-start">
           <div className="bg-background p-8 rounded-lg transition-shadow duration-300 hover:shadow-xl">
-            <h3 className="text-2xl font-bold text-primary mb-6">Contact Information</h3>
+            <h3 className="text-2xl font-bold text-primary-foreground mb-6">Contact Information</h3>
             <div className="space-y-6">
               <div className="flex items-start gap-4">
-                <div className="bg-accent/10 p-3 rounded-full">
-                  <Mail className="h-6 w-6 text-accent" />
+                <div className="bg-primary/10 p-3 rounded-full">
+                  <Mail className="h-6 w-6 text-primary-foreground" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-primary">Email</h4>
-                  <a href="mailto:hello@growmedia.com" className="text-muted-foreground hover:text-accent">hello@growmedia.com</a>
+                  <h4 className="font-semibold text-primary-foreground">Email</h4>
+                  <a href="mailto:hello@growmedia.com" className="text-muted-foreground hover:text-primary-foreground">hello@growmedia.com</a>
                 </div>
               </div>
               <div className="flex items-start gap-4">
-                <div className="bg-accent/10 p-3 rounded-full">
-                  <Phone className="h-6 w-6 text-accent" />
+                <div className="bg-primary/10 p-3 rounded-full">
+                  <Phone className="h-6 w-6 text-primary-foreground" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-primary">Phone</h4>
-                  <a href="tel:+1234567890" className="text-muted-foreground hover:text-accent">+1 (234) 567-890</a>
+                  <h4 className="font-semibold text-primary-foreground">Phone</h4>
+                  <a href="tel:+1234567890" className="text-muted-foreground hover:text-primary-foreground">+1 (234) 567-890</a>
                 </div>
               </div>
               <div className="flex items-start gap-4">
-                <div className="bg-accent/10 p-3 rounded-full">
-                  <MapPin className="h-6 w-6 text-accent" />
+                <div className="bg-primary/10 p-3 rounded-full">
+                  <MapPin className="h-6 w-6 text-primary-foreground" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-primary">Office</h4>
+                  <h4 className="font-semibold text-primary-foreground">Office</h4>
                   <p className="text-muted-foreground">123 Growth Lane, Digital City, 90210</p>
                 </div>
               </div>
@@ -165,7 +165,7 @@ function ContactSection() {
             </div>
           </div>
           <div className="bg-background p-8 rounded-lg transition-shadow duration-300 hover:shadow-xl">
-            <h3 className="text-2xl font-bold text-primary mb-6">Send Us a Message</h3>
+            <h3 className="text-2xl font-bold text-primary-foreground mb-6">Send Us a Message</h3>
             <ContactForm />
           </div>
         </div>

@@ -16,8 +16,8 @@ const stockData = [
 
 const StockItem = ({ name, price, change, positive }: { name: string, price: string, change: string, positive: boolean }) => (
     <div className="flex items-center gap-4 text-sm mx-4 flex-shrink-0">
-        <span className="font-semibold text-white">{name}</span>
-        <span className="text-gray-300">{price}</span>
+        <span className="font-semibold text-background">{name}</span>
+        <span className="text-gray-200">{price}</span>
         <div className={cn("flex items-center gap-1", positive ? "text-green-500" : "text-red-500")}>
             {positive ? <ArrowUp size={14} /> : <ArrowDown size={14} />}
             <span>{change}</span>

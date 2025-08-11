@@ -110,7 +110,7 @@ export function ContactForm() {
             </FormItem>
           )}
         />
-        <Button type="submit" className="w-full bg-accent hover:bg-accent/90" size="lg">Send Message</Button>
+        <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-primary-foreground" size="lg">Send Message</Button>
       </form>
     </Form>
   );
