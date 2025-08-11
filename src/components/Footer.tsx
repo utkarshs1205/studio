@@ -1,7 +1,8 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
-import { BotMessageSquare, Linkedin, Twitter, Instagram } from "lucide-react";
+import { Linkedin, Twitter, Instagram } from "lucide-react";
 import { navItems } from "@/lib/data";
 import type { NavItem } from "@/lib/types";
 
@@ -11,9 +12,8 @@ export function Footer() {
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           <div className="space-y-4">
-            <Link href="/" className="flex items-center gap-2 font-bold text-xl text-primary">
-              <BotMessageSquare className="h-7 w-7 text-accent" />
-              <span>Grow Media</span>
+            <Link href="/" className="flex items-center">
+               <Image src="/logo.png" alt="Grow Media Logo" width={150} height={62} />
             </Link>
             <p className="text-muted-foreground">We blend creativity with strategy to elevate your social media presence.</p>
             <div className="flex space-x-4">
