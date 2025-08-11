@@ -19,7 +19,7 @@ export function Header() {
 
   return (
     <header className="sticky top-4 z-50 w-full">
-      <div className="container mx-auto flex h-16 max-w-5xl items-center justify-between px-4 bg-secondary/95 backdrop-blur supports-[backdrop-filter]:bg-secondary/60 border border-gray-300 rounded-full">
+      <div className="container mx-auto flex h-16 max-w-5xl items-center justify-between px-4 bg-secondary/95 backdrop-blur supports-[backdrop-filter]:bg-secondary/60 border-gray-500 border rounded-full">
         <Link href="/" className="flex items-center">
           <Image src="/logo.png" alt="Grow Media Logo" width={140} height={35} />
         </Link>
@@ -30,7 +30,7 @@ export function Header() {
               href={isHome ? item.href : `/${item.href}`}
               className={cn(
                 "text-sm font-medium transition-colors hover:text-primary",
-                 "text-muted-foreground"
+                 "text-foreground"
               )}
             >
               {item.title}
