@@ -6,7 +6,7 @@ import { useState } from "react";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { navItems } from "@/lib/data";
 import { cn } from "@/lib/utils";
 import type { NavItem } from "@/lib/types";
@@ -51,6 +51,9 @@ export function Header() {
               </Button>
             </SheetTrigger>
             <SheetContent side="right">
+              <SheetHeader>
+                <SheetTitle className="sr-only">Navigation Menu</SheetTitle>
+              </SheetHeader>
               <div className="flex flex-col h-full">
                 <div className="flex justify-between items-center border-b pb-4 mb-4">
                   <Link href="/" className="flex items-center text-2xl font-bold text-primary" onClick={() => setIsOpen(false)}>
