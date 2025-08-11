@@ -19,7 +19,7 @@ function HeroSection() {
         <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mb-8">
           Welcome to Grow Media, where we blend creativity with strategy to elevate your social media presence. Let's build something amazing together.
         </p>
-        <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground">
+        <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground transition-transform duration-300 hover:scale-105">
           <Link href="#contact">Book a Free Strategy Call</Link>
         </Button>
       </div>
@@ -47,8 +47,8 @@ function AboutSection() {
                             We are committed to transparency, creativity, and data-driven results. Your success is our success.
                         </p>
                     </div>
-                    <div className="relative h-80 rounded-lg overflow-hidden">
-                        <Image src="https://placehold.co/800x600.png" alt="Our mission" layout="fill" objectFit="cover" data-ai-hint="team collaboration" />
+                    <div className="relative h-80 rounded-lg overflow-hidden group">
+                        <Image src="https://placehold.co/800x600.png" alt="Our mission" layout="fill" objectFit="cover" data-ai-hint="team collaboration" className="transition-transform duration-500 group-hover:scale-105"/>
                     </div>
                 </div>
             </div>
@@ -67,9 +67,9 @@ function ServicesSection() {
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {services.map((service: Service) => (
-            <Card key={service.title} className="flex flex-col text-center items-center p-8 border-2 hover:border-accent hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2">
-              <div className="p-5 bg-accent/10 rounded-full mb-5">
+          {services.map((service: Service, index: number) => (
+            <Card key={service.title} className="flex flex-col text-center items-center p-8 border-2 hover:border-accent hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+              <div className="p-5 bg-accent/10 rounded-full mb-5 transition-transform duration-300 group-hover:scale-110">
                 <service.icon className="w-10 h-10 text-accent" />
               </div>
               <CardHeader className="p-0">
@@ -104,7 +104,7 @@ function ClientsSection() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center justify-items-center">
           {clients.map(client => (
-            <div key={client.name} className="flex flex-col items-center gap-4 text-center">
+            <div key={client.name} className="flex flex-col items-center gap-4 text-center transition-transform duration-300 hover:scale-105">
               <div className="relative w-48 h-36 rounded-lg overflow-hidden bg-white shadow-md p-4 flex items-center justify-center">
                  <Image src={client.logo} alt={`${client.name} logo`} width={160} height={120} objectFit="contain" data-ai-hint={client.hint}/>
               </div>
@@ -129,7 +129,7 @@ function ContactSection() {
           </p>
         </div>
         <div className="grid md:grid-cols-2 gap-16 items-start">
-          <div className="bg-background p-8 rounded-lg">
+          <div className="bg-background p-8 rounded-lg transition-shadow duration-300 hover:shadow-xl">
             <h3 className="text-2xl font-bold text-primary mb-6">Contact Information</h3>
             <div className="space-y-6">
               <div className="flex items-start gap-4">
@@ -160,11 +160,11 @@ function ContactSection() {
                 </div>
               </div>
             </div>
-            <div className="mt-8 h-64 rounded-lg overflow-hidden relative">
-              <Image src="https://placehold.co/800x600.png" layout="fill" objectFit="cover" alt="Map to Grow Media office" data-ai-hint="city map" />
+            <div className="mt-8 h-64 rounded-lg overflow-hidden relative group">
+              <Image src="https://placehold.co/800x600.png" layout="fill" objectFit="cover" alt="Map to Grow Media office" data-ai-hint="city map" className="transition-transform duration-500 group-hover:scale-105" />
             </div>
           </div>
-          <div className="bg-background p-8 rounded-lg">
+          <div className="bg-background p-8 rounded-lg transition-shadow duration-300 hover:shadow-xl">
             <h3 className="text-2xl font-bold text-primary mb-6">Send Us a Message</h3>
             <ContactForm />
           </div>
