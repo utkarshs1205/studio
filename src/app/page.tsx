@@ -87,20 +87,28 @@ function ServicesSection() {
 }
 
 function ClientsSection() {
-  const clients = ["DAN"];
+  const clients = [
+    { name: "Dan BRO", logo: "https://placehold.co/200x150.png", hint: "bakery logo" },
+    { name: "Barbeque Nation", logo: "https://placehold.co/200x150.png", hint: "restaurant logo" },
+    { name: "Ganga Aarti", logo: "https://placehold.co/200x150.png", hint: "fire ritual" },
+  ];
+
   return (
     <section id="clients" className="py-16 md:py-24">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-primary">Clients</h2>
           <p className="text-md md:text-lg text-muted-foreground mt-2">
-            we have worked for
+            We have worked for
           </p>
         </div>
-        <div className="flex justify-center items-center flex-wrap gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center justify-items-center">
           {clients.map(client => (
-            <div key={client} className="text-4xl font-bold text-muted-foreground grayscale hover:grayscale-0 transition-all duration-300">
-              {client}
+            <div key={client.name} className="flex flex-col items-center gap-4 text-center">
+              <div className="relative w-48 h-36 rounded-lg overflow-hidden bg-white shadow-md p-4 flex items-center justify-center">
+                 <Image src={client.logo} alt={`${client.name} logo`} width={160} height={120} objectFit="contain" data-ai-hint={client.hint}/>
+              </div>
+              <p className="font-semibold text-primary">{client.name}</p>
             </div>
           ))}
         </div>
@@ -108,6 +116,7 @@ function ClientsSection() {
     </section>
   );
 }
+
 
 function ContactSection() {
     return (
