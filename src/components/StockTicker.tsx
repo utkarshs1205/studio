@@ -1,5 +1,4 @@
 import { cn } from "@/lib/utils";
-import { TrendingUp } from "lucide-react";
 
 const services = [
     { name: 'Social Media Management' },
@@ -9,7 +8,6 @@ const services = [
 
 const ServiceItem = ({ name }: { name: string }) => (
     <div className="flex items-center gap-2 text-sm mx-4 flex-shrink-0">
-        <TrendingUp size={16} className="text-green-400" />
         <span className="font-semibold text-background">{name}</span>
     </div>
 );
