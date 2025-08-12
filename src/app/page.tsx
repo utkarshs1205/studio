@@ -128,7 +128,7 @@ function PlatformsSection() {
       <div className="container mx-auto px-4 text-center">
         <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">Platforms We Master</h2>
         <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-12">
-          We specialize in all major social media platforms to maximize your reach
+          We specialise in creating high-performing Facebook and Instagram ad campaigns that drive real results
         </p>
         <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-2 gap-6 max-w-lg mx-auto mb-12">
           {platforms.map((platform) => (
