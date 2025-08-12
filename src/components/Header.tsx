@@ -18,8 +18,8 @@ export function Header() {
   const isHome = pathname === '/';
 
   return (
-    <header className="sticky top-4 z-50 w-full mt-4">
-      <div className="container mx-auto flex h-16 max-w-5xl items-center justify-between px-4 bg-secondary/95 backdrop-blur supports-[backdrop-filter]:bg-secondary/60 border-gray-500 border rounded-full">
+    <header className="sticky top-0 md:top-4 z-50 w-full mt-0 md:mt-4">
+      <div className="container mx-auto flex h-16 max-w-5xl items-center justify-between px-4 bg-secondary/95 backdrop-blur supports-[backdrop-filter]:bg-secondary/60 md:border-gray-500 md:border md:rounded-full">
         <Link href="/" className="flex items-center">
           <span className="font-bold text-lg">Grow Media</span>
         </Link>

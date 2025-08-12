@@ -36,10 +36,10 @@ export function Footer() {
             </Link>
             <p className="text-muted-foreground">We blend creativity with strategy to elevate your social media presence.</p>
             <div className="flex space-x-4">
-              <Link href="https://www.instagram.com/grow.media.co" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary"><Instagram className="h-6 w-6" /></Link>
-              <Link href="https://www.facebook.com/grow.media.co" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary"><Facebook className="h-6 w-6" /></Link>
-              <Link href="https://wa.me/+918957215669" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary"><WhatsAppIcon className="h-6 w-6" /></Link>
-              <a href="mailto:nitinkumarjf5249@gmail.com" className="text-muted-foreground hover:text-primary"><Mail className="h-6 w-6" /></a>
+              <Link href="https://www.instagram.com/grow.media.co" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors"><Instagram className="h-6 w-6" /></Link>
+              <Link href="https://www.facebook.com/grow.media.co" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors"><Facebook className="h-6 w-6" /></Link>
+              <Link href="https://wa.me/+918957215669" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors"><WhatsAppIcon className="h-6 w-6" /></Link>
+              <a href="mailto:nitinkumarjf5249@gmail.com" className="text-muted-foreground hover:text-primary transition-colors"><Mail className="h-6 w-6" /></a>
             </div>
           </div>
           <div>

@@ -92,12 +92,12 @@ function ServicesSection() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service: Service, index: number) => (
-            <Card key={service.title} className="flex flex-col text-center items-center p-8 border-2 hover:border-primary hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 bg-background">
+            <Card key={service.title} className="flex flex-col text-center items-center p-6 md:p-8 border-2 hover:border-primary hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 bg-background">
               <div className="p-5 bg-primary/10 rounded-full mb-5 transition-transform duration-300 group-hover:scale-110">
-                <service.icon className="w-10 h-10 text-primary" />
+                <service.icon className="w-8 h-8 md:w-10 md:h-10 text-primary" />
               </div>
               <CardHeader className="p-0">
-                <CardTitle className="text-2xl font-bold text-foreground">{service.title}</CardTitle>
+                <CardTitle className="text-xl md:text-2xl font-bold text-foreground">{service.title}</CardTitle>
               </CardHeader>
               <CardContent className="p-0 mt-4 flex-grow">
                 <p className="text-muted-foreground leading-relaxed">{service.description}</p>
@@ -156,9 +156,9 @@ function PlatformsSection() {
         </p>
         <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-2 gap-6 max-w-lg mx-auto mb-12">
           {platforms.map((platform) => (
-            <Link key={platform.name} href={platform.href} target="_blank" rel="noopener noreferrer" className="bg-background p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 flex items-center justify-center gap-3 hover:scale-105 transform">
-              <platform.icon className="h-7 w-7 text-primary" />
-              <span className="font-semibold text-foreground">{platform.name}</span>
+            <Link key={platform.name} href={platform.href} target="_blank" rel="noopener noreferrer" className="bg-background p-4 md:p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 flex items-center justify-center gap-3 hover:scale-105 transform">
+              <platform.icon className="h-6 w-6 md:h-7 md:w-7 text-primary" />
+              <span className="font-semibold text-foreground text-sm md:text-base">{platform.name}</span>
             </Link>
           ))}
         </div>
@@ -194,14 +194,14 @@ function ContactSection() {
     return (
     <section id="contact" className="py-16 md:py-24 bg-background">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-16">
+        <div className="text-center mb-12 md:mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground">Let's Talk</h2>
-          <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mt-4">
             Have a project in mind or just want to say hello? We'd love to hear from you.
           </p>
         </div>
         <div className="grid md:grid-cols-2 gap-16 items-start">
-          <div className="bg-secondary p-8 rounded-lg transition-shadow duration-300 hover:shadow-xl">
+          <div className="bg-secondary p-6 md:p-8 rounded-lg transition-shadow duration-300 hover:shadow-xl">
             <h3 className="text-2xl font-bold text-foreground mb-6">Contact Information</h3>
             <div className="space-y-6">
               <div className="flex items-start gap-4">
@@ -210,7 +210,7 @@ function ContactSection() {
                 </div>
                 <div>
                   <h4 className="font-semibold text-foreground">Email</h4>
-                  <a href="mailto:nitinkumarjf5249@gmail.com" className="text-muted-foreground hover:text-primary">nitinkumarjf5249@gmail.com</a>
+                  <a href="mailto:nitinkumarjf5249@gmail.com" className="text-muted-foreground hover:text-primary break-all">nitinkumarjf5249@gmail.com</a>
                 </div>
               </div>
               <div className="flex items-start gap-4">
@@ -236,7 +236,7 @@ function ContactSection() {
               <Image src="https://placehold.co/800x600.png" fill={true} alt="Map to Grow Media office" data-ai-hint="city map" className="object-cover transition-transform duration-500 group-hover:scale-105" />
             </div>
           </div>
-          <div className="bg-secondary p-8 rounded-lg transition-shadow duration-300 hover:shadow-xl">
+          <div className="bg-secondary p-6 md:p-8 rounded-lg transition-shadow duration-300 hover:shadow-xl">
             <h3 className="text-2xl font-bold text-foreground mb-6">Send Us a Message</h3>
             <ContactForm />
           </div>
