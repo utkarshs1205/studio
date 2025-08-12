@@ -48,7 +48,7 @@ function AboutSection() {
                         </p>
                     </div>
                     <div className="relative h-80 rounded-lg overflow-hidden group">
-                        <Image src="https://placehold.co/800x600.png" alt="Our mission" layout="fill" objectFit="cover" data-ai-hint="team collaboration" className="transition-transform duration-500 group-hover:scale-105"/>
+                        <Image src="https://placehold.co/800x600.png" alt="Our mission" fill={true} data-ai-hint="team collaboration" className="object-cover transition-transform duration-500 group-hover:scale-105"/>
                     </div>
                 </div>
             </div>
@@ -106,7 +106,7 @@ function ClientsSection() {
           {clients.map(client => (
             <div key={client.name} className="flex flex-col items-center gap-4 text-center transition-transform duration-300 hover:scale-105">
               <div className="relative w-48 h-36 rounded-lg overflow-hidden bg-white shadow-md p-4 flex items-center justify-center">
-                 <Image src={client.logo} alt={`${client.name} logo`} width={160} height={120} objectFit="contain" data-ai-hint={client.hint}/>
+                 <Image src={client.logo} alt={`${client.name} logo`} width={160} height={120} className="object-contain" data-ai-hint={client.hint}/>
               </div>
               <p className="font-semibold text-foreground">{client.name}</p>
             </div>
@@ -179,7 +179,7 @@ function ContactSection() {
               </div>
             </div>
             <div className="mt-8 h-64 rounded-lg overflow-hidden relative group">
-              <Image src="https://placehold.co/800x600.png" layout="fill" objectFit="cover" alt="Map to Grow Media office" data-ai-hint="city map" className="transition-transform duration-500 group-hover:scale-105" />
+              <Image src="https://placehold.co/800x600.png" fill={true} objectFit="cover" alt="Map to Grow Media office" data-ai-hint="city map" className="object-cover transition-transform duration-500 group-hover:scale-105" />
             </div>
           </div>
           <div className="bg-background p-8 rounded-lg transition-shadow duration-300 hover:shadow-xl">
