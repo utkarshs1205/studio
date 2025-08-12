@@ -1,9 +1,12 @@
 import { cn } from "@/lib/utils";
 
 const services = [
-    { name: 'Social Media Management.' },
+    { name: 'Social Media Marketing.' },
     { name: 'Content Creation.' },
-    { name: 'Ads Management.' },
+    { name: 'Branding & Packaging.' },
+    { name: 'photoshoot & videoshoot.' },
+    { name: 'influencer marketing.' },
+    { name: 'ads management.' },
 ];
 
 const ServiceItem = ({ name }: { name: string }) => (
