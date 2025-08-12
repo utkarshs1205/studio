@@ -6,7 +6,7 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { services, teamMembers } from "@/lib/data";
 import type { Service, TeamMember } from "@/lib/types";
 import { ContactForm } from "@/components/ContactForm";
-import { Mail, Phone } from "lucide-react";
+import { Mail, Phone, Instagram, Facebook, Twitter, Linkedin, Youtube } from "lucide-react";
 
 
 function HeroSection() {
@@ -117,6 +117,39 @@ function ClientsSection() {
   );
 }
 
+function PlatformsSection() {
+  const platforms = [
+    { name: 'Instagram', icon: Instagram, href: '#' },
+    { name: 'Facebook', icon: Facebook, href: '#' },
+    { name: 'Twitter', icon: Twitter, href: '#' },
+    { name: 'LinkedIn', icon: Linkedin, href: '#' },
+    { name: 'YouTube', icon: Youtube, href: '#' },
+  ];
+
+  return (
+    <section id="platforms" className="py-16 md:py-24 bg-secondary">
+      <div className="container mx-auto px-4 text-center">
+        <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">Platforms We Master</h2>
+        <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-12">
+          We specialize in all major social media platforms to maximize your reach
+        </p>
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 max-w-4xl mx-auto mb-12">
+          {platforms.map((platform) => (
+            <Link key={platform.name} href={platform.href} className="bg-background p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 flex items-center justify-center gap-3 hover:scale-105 transform">
+              <platform.icon className="h-7 w-7 text-primary" />
+              <span className="font-semibold text-foreground">{platform.name}</span>
+            </Link>
+          ))}
+        </div>
+        <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground transition-transform duration-300 hover:scale-105">
+          <Link href="#contact">Get Custom Strategy</Link>
+        </Button>
+      </div>
+    </section>
+  );
+}
+
+
 function WhatsAppIcon(props: React.SVGProps<SVGSVGElement>) {
     return (
         <svg
@@ -138,7 +171,7 @@ function WhatsAppIcon(props: React.SVGProps<SVGSVGElement>) {
 
 function ContactSection() {
     return (
-    <section id="contact" className="py-16 md:py-24 bg-secondary">
+    <section id="contact" className="py-16 md:py-24 bg-background">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground">Let's Talk</h2>
@@ -147,7 +180,7 @@ function ContactSection() {
           </p>
         </div>
         <div className="grid md:grid-cols-2 gap-16 items-start">
-          <div className="bg-background p-8 rounded-lg transition-shadow duration-300 hover:shadow-xl">
+          <div className="bg-secondary p-8 rounded-lg transition-shadow duration-300 hover:shadow-xl">
             <h3 className="text-2xl font-bold text-foreground mb-6">Contact Information</h3>
             <div className="space-y-6">
               <div className="flex items-start gap-4">
@@ -179,10 +212,10 @@ function ContactSection() {
               </div>
             </div>
             <div className="mt-8 h-64 rounded-lg overflow-hidden relative group">
-              <Image src="https://placehold.co/800x600.png" fill={true} objectFit="cover" alt="Map to Grow Media office" data-ai-hint="city map" className="object-cover transition-transform duration-500 group-hover:scale-105" />
+              <Image src="https://placehold.co/800x600.png" fill={true} alt="Map to Grow Media office" data-ai-hint="city map" className="object-cover transition-transform duration-500 group-hover:scale-105" />
             </div>
           </div>
-          <div className="bg-background p-8 rounded-lg transition-shadow duration-300 hover:shadow-xl">
+          <div className="bg-secondary p-8 rounded-lg transition-shadow duration-300 hover:shadow-xl">
             <h3 className="text-2xl font-bold text-foreground mb-6">Send Us a Message</h3>
             <ContactForm />
           </div>
@@ -199,6 +232,7 @@ export default function Home() {
       <AboutSection />
       <ServicesSection />
       <ClientsSection />
+      <PlatformsSection />
       <ContactSection />
     </>
   );
