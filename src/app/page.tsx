@@ -121,9 +121,6 @@ function PlatformsSection() {
   const platforms = [
     { name: 'Instagram', icon: Instagram, href: '#' },
     { name: 'Facebook', icon: Facebook, href: '#' },
-    { name: 'Twitter', icon: Twitter, href: '#' },
-    { name: 'LinkedIn', icon: Linkedin, href: '#' },
-    { name: 'YouTube', icon: Youtube, href: '#' },
   ];
 
   return (
@@ -133,7 +130,7 @@ function PlatformsSection() {
         <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-12">
           We specialize in all major social media platforms to maximize your reach
         </p>
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 max-w-4xl mx-auto mb-12">
+        <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-2 gap-6 max-w-lg mx-auto mb-12">
           {platforms.map((platform) => (
             <Link key={platform.name} href={platform.href} className="bg-background p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 flex items-center justify-center gap-3 hover:scale-105 transform">
               <platform.icon className="h-7 w-7 text-primary" />

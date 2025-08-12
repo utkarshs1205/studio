@@ -17,8 +17,6 @@ export function Footer() {
             </Link>
             <p className="text-muted-foreground">We blend creativity with strategy to elevate your social media presence.</p>
             <div className="flex space-x-4">
-              <Link href="#" className="text-muted-foreground hover:text-primary"><Linkedin className="h-6 w-6" /></Link>
-              <Link href="#" className="text-muted-foreground hover:text-primary"><Twitter className="h-6 w-6" /></Link>
               <Link href="#" className="text-muted-foreground hover:text-primary"><Instagram className="h-6 w-6" /></Link>
             </div>
           </div>
