@@ -91,14 +91,41 @@ export default {
         'scroll': {
           '0%': { transform: 'translateX(0)' },
           '100%': { transform: 'translateX(-50%)' },
-        }
+        },
+        'fade-in-up': {
+            '0%': {
+                opacity: '0',
+                transform: 'translateY(10px)'
+            },
+            '100%': {
+                opacity: '1',
+                transform: 'translateY(0)'
+            },
+        },
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
         'scroll': 'scroll 20s linear infinite',
+        'fade-in-up': 'fade-in-up 0.5s ease-out forwards',
       },
+      animationDelay: {
+        '200': '200ms',
+        '400': '400ms',
+      }
     },
   },
-  plugins: [require('tailwindcss-animate')],
+  plugins: [
+    require('tailwindcss-animate'),
+    function({ addUtilities }: { addUtilities: any }) {
+      addUtilities({
+        '.animation-delay-200': {
+          'animation-delay': '200ms',
+        },
+        '.animation-delay-400': {
+          'animation-delay': '400ms',
+        },
+      })
+    }
+  ],
 } satisfies Config;

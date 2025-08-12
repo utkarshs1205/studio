@@ -11,17 +11,19 @@ import { Mail, Phone, Instagram, Facebook, Twitter, Linkedin, Youtube } from "lu
 
 function HeroSection() {
   return (
-    <section className="py-20 md:py-32 bg-background">
+    <section className="py-20 md:py-32 bg-background overflow-hidden">
       <div className="container mx-auto text-center px-4">
-        <h1 className="text-4xl md:text-6xl font-extrabold text-foreground tracking-tight mb-6">
+        <h1 className="text-4xl md:text-6xl font-extrabold text-foreground tracking-tight mb-6 animate-fade-in-up">
           We Grow Brands Online.
         </h1>
-        <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mb-8">
+        <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mb-8 animate-fade-in-up animation-delay-200">
           Welcome to Grow Media, where we blend creativity with strategy to elevate your social media presence. Let's build something amazing together.
         </p>
-        <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground transition-transform duration-300 hover:scale-105">
-          <Link href="#contact">Book a Free Strategy Call</Link>
-        </Button>
+        <div className="animate-fade-in-up animation-delay-400">
+          <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground transition-transform duration-300 hover:scale-105">
+            <Link href="#contact">Book a Free Strategy Call</Link>
+          </Button>
+        </div>
       </div>
     </section>
   );
