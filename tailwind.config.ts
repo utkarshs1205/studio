@@ -102,12 +102,21 @@ export default {
                 transform: 'translateY(0)'
             },
         },
+        'typing': {
+          'from': { width: '0' },
+          'to': { width: '100%' }
+        },
+        'blink-caret': {
+          'from, to': { borderColor: 'transparent' },
+          '50%': { borderColor: 'hsl(var(--primary))' },
+        }
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
         'scroll': 'scroll 20s linear infinite',
         'fade-in-up': 'fade-in-up 0.5s ease-out forwards',
+        'typing': 'blink-caret .75s step-end infinite',
       },
       animationDelay: {
         '200': '200ms',

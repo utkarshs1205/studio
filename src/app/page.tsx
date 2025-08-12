@@ -1,3 +1,6 @@
+
+"use client";
+
 import Link from "next/link";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
@@ -7,14 +10,33 @@ import { services, teamMembers } from "@/lib/data";
 import type { Service, TeamMember } from "@/lib/types";
 import { ContactForm } from "@/components/ContactForm";
 import { Mail, Phone, Instagram, Facebook, Twitter, Linkedin, Youtube } from "lucide-react";
+import { useState, useEffect } from "react";
 
 
 function HeroSection() {
+  const [text, setText] = useState('');
+  const fullText = "We Grow Brands Online.";
+
+  useEffect(() => {
+    let i = 0;
+    const typingInterval = setInterval(() => {
+      if (i < fullText.length) {
+        setText(fullText.substring(0, i + 1));
+        i++;
+      } else {
+        clearInterval(typingInterval);
+      }
+    }, 100);
+    return () => clearInterval(typingInterval);
+  }, []);
+
   return (
     <section className="py-20 md:py-32 bg-background overflow-hidden">
       <div className="container mx-auto text-center px-4">
-        <h1 className="text-4xl md:text-6xl font-extrabold text-foreground tracking-tight mb-6 animate-fade-in-up">
-          We Grow Brands Online.
+        <h1 className="text-4xl md:text-6xl font-extrabold text-foreground tracking-tight mb-6 h-20 md:h-24">
+          <span className="inline-block align-bottom animate-typing overflow-hidden whitespace-nowrap border-r-4 border-r-primary pr-1">
+            {text}
+          </span>
         </h1>
         <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mb-8 animate-fade-in-up animation-delay-200">
           Welcome to Grow Media, where we blend creativity with strategy to elevate your social media presence. Let's build something amazing together.
