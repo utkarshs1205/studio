@@ -34,7 +34,7 @@ function HeroSection() {
     <section className="py-20 md:py-32 bg-background overflow-hidden">
       <div className="container mx-auto text-center px-4">
         <h1 className="text-4xl md:text-6xl font-extrabold text-foreground tracking-tight mb-6 h-24 md:h-24 flex items-center justify-center">
-          <span className="inline-block animate-typing overflow-hidden whitespace-nowrap border-r-4 border-r-primary pr-1">
+          <span className="inline-block animate-typing border-r-4 border-r-primary pr-1">
             {text}
           </span>
         </h1>
