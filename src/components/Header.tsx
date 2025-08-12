@@ -18,10 +18,10 @@ export function Header() {
   const isHome = pathname === '/';
 
   return (
-    <header className="sticky top-4 z-50 w-full">
+    <header className="sticky top-4 z-50 w-full mt-4">
       <div className="container mx-auto flex h-16 max-w-5xl items-center justify-between px-4 bg-secondary/95 backdrop-blur supports-[backdrop-filter]:bg-secondary/60 border-gray-500 border rounded-full">
         <Link href="/" className="flex items-center">
-          <Image src="/logo.png" alt="Grow Media Logo" width={140} height={35} />
+          <span className="font-bold text-lg">Grow Media</span>
         </Link>
         <nav className="hidden md:flex items-center gap-6">
           {navItems.map((item: NavItem) => (
@@ -57,7 +57,7 @@ export function Header() {
               <div className="flex flex-col h-full">
                 <div className="flex justify-between items-center border-b pb-4 mb-4">
                   <Link href="/" className="flex items-center" onClick={() => setIsOpen(false)}>
-                     <Image src="/logo.png" alt="Grow Media Logo" width={140} height={35} />
+                     <span className="font-bold text-lg">Grow Media</span>
                   </Link>
                   <Button variant="ghost" size="icon" onClick={() => setIsOpen(false)}>
                     <X className="h-6 w-6" />
