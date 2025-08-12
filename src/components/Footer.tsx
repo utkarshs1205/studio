@@ -33,7 +33,7 @@ export function Footer() {
           <div>
             <h3 className="font-semibold text-foreground mb-4">Contact Us</h3>
             <ul className="space-y-2 text-muted-foreground">
-              <li><a href="mailto:hello@growmedia.com" className="hover:text-primary">hello@growmedia.com</a></li>
+              <li><a href="mailto:nitinkumarjf5249@gmail.com" className="hover:text-primary">nitinkumarjf5249@gmail.com</a></li>
               <li><a href="tel:+918957215669" className="hover:text-primary">+91 89572 15669</a></li>
               <li><a href="https://wa.me/+918957215669" className="hover:text-primary" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
             </ul>

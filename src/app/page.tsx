@@ -48,7 +48,7 @@ function AboutSection() {
                         </p>
                     </div>
                     <div className="relative h-80 rounded-lg overflow-hidden group">
-                        <Image src="https://placehold.co/800x600.png" alt="Our mission" fill={true} data-ai-hint="digital marketing" className="object-cover transition-transform duration-500 group-hover:scale-105"/>
+                        <Image src="https://placehold.co/800x600.png" alt="Our mission" fill={true} data-ai-hint="digital marketing teamwork" className="object-cover transition-transform duration-500 group-hover:scale-105"/>
                     </div>
                 </div>
             </div>
@@ -186,7 +186,7 @@ function ContactSection() {
                 </div>
                 <div>
                   <h4 className="font-semibold text-foreground">Email</h4>
-                  <a href="mailto:hello@growmedia.com" className="text-muted-foreground hover:text-primary">hello@growmedia.com</a>
+                  <a href="mailto:nitinkumarjf5249@gmail.com" className="text-muted-foreground hover:text-primary">nitinkumarjf5249@gmail.com</a>
                 </div>
               </div>
               <div className="flex items-start gap-4">
