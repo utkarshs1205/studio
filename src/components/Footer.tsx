@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
-import { Linkedin, Twitter, Instagram, Facebook } from "lucide-react";
+import { Linkedin, Twitter, Instagram, Facebook, Mail } from "lucide-react";
 import { navItems } from "@/lib/data";
 import type { NavItem } from "@/lib/types";
 
@@ -39,6 +39,7 @@ export function Footer() {
               <Link href="https://www.instagram.com/grow.media.co" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary"><Instagram className="h-6 w-6" /></Link>
               <Link href="https://www.facebook.com/grow.media.co" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary"><Facebook className="h-6 w-6" /></Link>
               <Link href="https://wa.me/+918957215669" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary"><WhatsAppIcon className="h-6 w-6" /></Link>
+              <a href="mailto:nitinkumarjf5249@gmail.com" className="text-muted-foreground hover:text-primary"><Mail className="h-6 w-6" /></a>
             </div>
           </div>
           <div>
