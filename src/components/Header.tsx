@@ -29,11 +29,11 @@ export function Header() {
               key={item.title}
               href={isHome ? item.href : `/${item.href}`}
               className={cn(
-                "text-sm font-medium transition-colors hover:text-primary",
-                 "text-foreground"
+                "relative text-sm font-medium text-foreground transition-colors hover:text-primary group"
               )}
             >
               {item.title}
+              <span className="absolute bottom-0 left-0 h-0.5 bg-primary w-full scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-in-out origin-center"></span>
             </Link>
           ))}
         </nav>
