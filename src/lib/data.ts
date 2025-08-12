@@ -22,7 +22,7 @@ export const services: Service[] = [
   {
     icon: DollarSign,
     title: 'Paid Ads Management',
-    description: 'Maximize your ROI with our expertly managed paid advertising campaigns on Facebook, Instagram, TikTok, and more.',
+    description: 'Maximize your ROI with our expertly managed paid advertising campaigns on Facebook, Instagram, and more.',
   },
   {
     icon: Users,
