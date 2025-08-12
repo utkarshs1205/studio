@@ -48,7 +48,7 @@ function AboutSection() {
                         </p>
                     </div>
                     <div className="relative h-80 rounded-lg overflow-hidden group">
-                        <Image src="https://placehold.co/800x600.png" alt="Our mission" fill={true} data-ai-hint="team collaboration" className="object-cover transition-transform duration-500 group-hover:scale-105"/>
+                        <Image src="https://placehold.co/800x600.png" alt="Our mission" fill={true} data-ai-hint="digital marketing" className="object-cover transition-transform duration-500 group-hover:scale-105"/>
                     </div>
                 </div>
             </div>
