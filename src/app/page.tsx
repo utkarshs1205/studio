@@ -120,7 +120,7 @@ function ClientsSection() {
 function PlatformsSection() {
   const platforms = [
     { name: 'Instagram', icon: Instagram, href: 'https://www.instagram.com/grow.media.co' },
-    { name: 'Facebook', icon: Facebook, href: '#' },
+    { name: 'Facebook', icon: Facebook, href: 'https://www.facebook.com/grow.media.co' },
   ];
 
   return (
