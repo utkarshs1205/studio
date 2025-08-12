@@ -119,7 +119,7 @@ function ClientsSection() {
 
 function PlatformsSection() {
   const platforms = [
-    { name: 'Instagram', icon: Instagram, href: '#' },
+    { name: 'Instagram', icon: Instagram, href: 'https://www.instagram.com/grow.media.co' },
     { name: 'Facebook', icon: Facebook, href: '#' },
   ];
 
@@ -132,7 +132,7 @@ function PlatformsSection() {
         </p>
         <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-2 gap-6 max-w-lg mx-auto mb-12">
           {platforms.map((platform) => (
-            <Link key={platform.name} href={platform.href} className="bg-background p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 flex items-center justify-center gap-3 hover:scale-105 transform">
+            <Link key={platform.name} href={platform.href} target="_blank" rel="noopener noreferrer" className="bg-background p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 flex items-center justify-center gap-3 hover:scale-105 transform">
               <platform.icon className="h-7 w-7 text-primary" />
               <span className="font-semibold text-foreground">{platform.name}</span>
             </Link>

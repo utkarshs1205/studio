@@ -13,11 +13,11 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           <div className="space-y-4">
             <Link href="/" className="flex items-center">
-               <Image src="/logo.png" alt="Grow Media Logo" width={140} height={35} />
+               <span className="font-bold text-lg">Grow Media</span>
             </Link>
             <p className="text-muted-foreground">We blend creativity with strategy to elevate your social media presence.</p>
             <div className="flex space-x-4">
-              <Link href="#" className="text-muted-foreground hover:text-primary"><Instagram className="h-6 w-6" /></Link>
+              <Link href="https://www.instagram.com/grow.media.co" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary"><Instagram className="h-6 w-6" /></Link>
             </div>
           </div>
           <div>
