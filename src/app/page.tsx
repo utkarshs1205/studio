@@ -285,6 +285,7 @@ function SocialMediaPackagesSection() {
     },
     {
       type: "basic",
+      name: "Basic",
       features: [
         "2 Posts Per Week",
         "2-3 Stories Per Week",
@@ -294,7 +295,8 @@ function SocialMediaPackagesSection() {
         "Content Calendar (With Time & Date)",
         "Consistent Posting",
         "Instagram & Facebook Handling",
-      ]
+      ],
+      isPopular: false,
     },
     {
         type: "intermediate",
@@ -334,28 +336,26 @@ function SocialMediaPackagesSection() {
               <CarouselItem key={index} className="md:basis-1/2">
                 <div className="p-1 h-full">
                   {pkg.type === 'basic' ? (
-                    <div className="relative rounded-lg overflow-hidden group h-full aspect-[4/5]">
-                        <Image
-                            src={`https://placehold.co/800x1000.png`}
-                            alt="Basic Packages"
-                            width={800}
-                            height={1000}
-                            className="w-full h-full object-cover"
-                            data-ai-hint="social media feed"
-                        />
-                        <div className="absolute inset-0 bg-black/60 flex flex-col items-center justify-center text-center p-4">
-                            <h2 className="text-2xl md:text-3xl font-extrabold text-white tracking-tight mb-6">
-                                BASIC PACKAGES
-                            </h2>
-                            <ul className="space-y-2 text-left">
+                     <Card className={`flex flex-col h-full rounded-lg overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-2xl border`}>
+                        <CardHeader className="p-6 text-center">
+                            <CardTitle className="text-2xl font-bold text-foreground">{pkg.name}</CardTitle>
+                        </CardHeader>
+                        <CardContent className="flex-grow p-6 pt-0">
+                            <ul className="space-y-3 sm:space-y-4">
                                 {pkg.features?.map((feature, i) => (
-                                    <li key={i} className="flex items-center">
-                                        <span className="text-md md:text-lg font-light text-white">{feature}</span>
+                                    <li key={i} className="flex items-start">
+                                        <Check className="h-5 w-5 text-green-500 mr-3 mt-0.5 shrink-0" />
+                                        <span className="text-muted-foreground text-sm">{feature}</span>
                                     </li>
                                 ))}
                             </ul>
+                        </CardContent>
+                        <div className="p-6 pt-0 mt-auto">
+                            <Button asChild size="lg" className={`w-full bg-primary/80 hover:bg-primary text-primary-foreground`}>
+                                <Link href="#contact">Choose Plan</Link>
+                            </Button>
                         </div>
-                    </div>
+                      </Card>
                   ) : pkg.type === 'intermediate' ? (
                     <div className="relative rounded-lg overflow-hidden group h-full aspect-[4/5] bg-black text-white">
                         <div className="absolute inset-0 flex flex-col items-center justify-center text-center p-4">
@@ -534,3 +534,4 @@ export default function Home() {
     
 
     
+
