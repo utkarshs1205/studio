@@ -148,6 +148,9 @@ function PackagesSection() {
       type: "branding",
     },
     {
+      type: "social_media",
+    },
+    {
       type: "service",
       name: "Starter",
       price: "20,000",
@@ -242,16 +245,16 @@ function PackagesSection() {
                   ) : (
                     <div className="relative rounded-lg overflow-hidden group h-full aspect-square md:aspect-auto">
                       <Image 
-                        src="https://placehold.co/800x800.png" 
-                        alt="Branding Packages" 
+                        src={`https://placehold.co/800x800.png`}
+                        alt={pkg.type === 'branding' ? "Branding Packages" : "Social Media Packages"} 
                         width={800}
                         height={800}
                         className="w-full h-full object-cover"
-                        data-ai-hint="branding product packaging"
+                        data-ai-hint={pkg.type === 'branding' ? "branding product packaging" : "camera laptop desk"}
                       />
                       <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center text-center p-4">
                         <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight">
-                          BRANDING
+                          {pkg.type === 'branding' ? 'BRANDING' : 'SOCIAL MEDIA'}
                         </h2>
                         <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight mb-6">
                           PACKAGES
