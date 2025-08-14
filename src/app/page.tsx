@@ -230,6 +230,41 @@ function PackagesSection() {
   );
 }
 
+function BrandingPackagesSection() {
+  return (
+    <section id="branding-packages" className="py-16 md:py-24 bg-background">
+      <div className="container mx-auto px-4">
+        <div className="relative rounded-lg overflow-hidden group">
+          <Image 
+            src="https://placehold.co/1200x800.png" 
+            alt="Branding Packages" 
+            width={1200}
+            height={800}
+            className="w-full h-auto object-cover"
+            data-ai-hint="branding product packaging"
+          />
+          <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center text-center p-4">
+            <h2 className="text-4xl md:text-6xl font-extrabold text-white tracking-tight">
+              BRANDING
+            </h2>
+            <h2 className="text-4xl md:text-6xl font-extrabold text-white tracking-tight mb-8">
+              PACKAGES
+            </h2>
+            <div className="flex items-center space-x-4">
+              <span className="text-6xl md:text-8xl font-bold text-white">GM</span>
+              <div className="border-l-2 border-white pl-4">
+                <span className="text-xl md:text-2xl font-light text-white tracking-widest block">GROW</span>
+                <span className="text-xl md:text-2xl font-light text-white tracking-widest block">MEDIA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+
 function PlatformsSection() {
   const platforms = [
     { name: 'Instagram', icon: Instagram, href: 'https://www.instagram.com/grow.media.co' },
@@ -237,7 +272,7 @@ function PlatformsSection() {
   ];
 
   return (
-    <section id="platforms" className="py-16 md:py-24 bg-background">
+    <section id="platforms" className="py-16 md:py-24 bg-secondary">
       <div className="container mx-auto px-4 text-center">
         <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">Platforms We Master</h2>
         <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-12">
@@ -245,7 +280,7 @@ function PlatformsSection() {
         </p>
         <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-2 gap-6 max-w-lg mx-auto mb-12">
           {platforms.map((platform) => (
-            <Link key={platform.name} href={platform.href} target="_blank" rel="noopener noreferrer" className="bg-secondary p-4 md:p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 flex items-center justify-center gap-3 hover:scale-105 transform">
+            <Link key={platform.name} href={platform.href} target="_blank" rel="noopener noreferrer" className="bg-background p-4 md:p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 flex items-center justify-center gap-3 hover:scale-105 transform">
               <platform.icon className="h-6 w-6 md:h-7 md:w-7 text-primary" />
               <span className="font-semibold text-foreground text-sm md:text-base">{platform.name}</span>
             </Link>
@@ -343,8 +378,11 @@ export default function Home() {
       <ServicesSection />
       <ClientsSection />
       <PackagesSection />
+      <BrandingPackagesSection />
       <PlatformsSection />
       <ContactSection />
     </>
   );
 }
+
+    
