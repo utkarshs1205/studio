@@ -171,11 +171,19 @@ function PackagesSection() {
       price: "40,000",
       period: "/month",
       features: [
-        "Everything in Starter",
-        "Advanced Content Creation",
-        "Paid Ads Management",
-        "Bi-weekly Reporting",
-        "Influencer Outreach",
+        "Primary Logo",
+        "Secondary Logo",
+        "Submark",
+        "Favicon",
+        "Colour Palette + Typography",
+        "Business Card",
+        "Brand Guidelines",
+        "Visual Mood board",
+        "Letter Head",
+        "Tagline",
+        "Stationary Design",
+        "Brochure/Catalogue",
+        "Brand Presentation",
       ],
       isPopular: true,
     },
@@ -207,7 +215,7 @@ function PackagesSection() {
         <Carousel
           opts={{
             align: "start",
-            loop: true,
+            loop: false,
           }}
           className="w-full max-w-sm md:max-w-2xl lg:max-w-4xl mx-auto relative"
         >
