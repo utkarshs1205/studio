@@ -148,6 +148,19 @@ function PackagesSection() {
       type: "branding",
     },
     {
+      type: "basic",
+      features: [
+        "2 Posts Per Week",
+        "2-3 Stories Per Week",
+        "1 Reel Per Week",
+        "Relevant Captions",
+        "Hashtag Strategy",
+        "Content Calendar (With Time & Date)",
+        "Consistent Posting",
+        "Instagram & Facebook Handling",
+      ]
+    },
+    {
       type: "service",
       name: "Starter",
       price: "20,000",
@@ -239,7 +252,7 @@ function PackagesSection() {
                           </Button>
                       </div>
                     </Card>
-                  ) : (
+                  ) : pkg.type === 'branding' ? (
                     <div className="relative rounded-lg overflow-hidden group h-full aspect-[4/5] md:aspect-auto">
                       <Image 
                         src={`https://placehold.co/800x1000.png`} 
@@ -265,13 +278,36 @@ function PackagesSection() {
                         </div>
                       </div>
                     </div>
-                  )}
+                  ) : pkg.type === 'basic' ? (
+                    <div className="relative rounded-lg overflow-hidden group h-full aspect-[4/5] md:aspect-auto">
+                        <Image
+                            src={`https://placehold.co/800x1000.png`}
+                            alt="Basic Packages"
+                            width={800}
+                            height={1000}
+                            className="w-full h-full object-cover"
+                            data-ai-hint="social media feed"
+                        />
+                        <div className="absolute inset-0 bg-black/60 flex flex-col items-center justify-center text-center p-4">
+                            <h2 className="text-2xl md:text-3xl font-extrabold text-white tracking-tight mb-6">
+                                BASIC PACKAGES
+                            </h2>
+                            <ul className="space-y-2 text-left">
+                                {pkg.features?.map((feature, i) => (
+                                    <li key={i} className="flex items-center">
+                                        <span className="text-md md:text-lg font-light text-white">{feature}</span>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+                    </div>
+                  ) : null }
                 </div>
               </CarouselItem>
             ))}
           </CarouselContent>
           <CarouselPrevious className="absolute left-0 -translate-x-1/2 md:-left-4 top-1/2 -translate-y-1/2 z-10" />
-          <CarouselNext className="absolute right-0 translate-x-1/2 md:right-0 top-1/2 -translate-y-1/2 z-10" />
+          <CarouselNext className="absolute right-0 translate-x-1/2 md:-right-4 top-1/2 -translate-y-1/2 z-10" />
         </Carousel>
       </div>
     </section>
@@ -310,48 +346,6 @@ function SocialMediaPackagesSection() {
       </div>
     </section>
   );
-}
-
-function BasicPackagesSection() {
-    const features = [
-        "2 Posts Per Week",
-        "2-3 Stories Per Week",
-        "1 Reel Per Week",
-        "Relevant Captions",
-        "Hashtag Strategy",
-        "Content Calendar (With Time & Date)",
-        "Consistent Posting",
-        "Instagram & Facebook Handling",
-    ];
-
-    return (
-        <section id="basic-packages" className="py-16 md:py-24 bg-secondary">
-            <div className="container mx-auto px-4">
-                <div className="relative rounded-lg overflow-hidden group max-w-lg mx-auto aspect-square">
-                    <Image
-                        src={`https://placehold.co/800x800.png`}
-                        alt="Basic Packages"
-                        width={800}
-                        height={800}
-                        className="w-full h-full object-cover"
-                        data-ai-hint="social media feed"
-                    />
-                    <div className="absolute inset-0 bg-black/60 flex flex-col items-center justify-center text-center p-4">
-                        <h2 className="text-2xl md:text-3xl font-extrabold text-white tracking-tight mb-6">
-                            BASIC PACKAGES
-                        </h2>
-                        <ul className="space-y-2 text-left">
-                            {features.map((feature, i) => (
-                                <li key={i} className="flex items-center">
-                                    <span className="text-md md:text-lg font-light text-white">{feature}</span>
-                                </li>
-                            ))}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-    );
 }
 
 function PlatformsSection() {
@@ -468,9 +462,10 @@ export default function Home() {
       <ClientsSection />
       <PackagesSection />
       <SocialMediaPackagesSection />
-      <BasicPackagesSection />
       <PlatformsSection />
       <ContactSection />
     </>
   );
 }
+
+    
