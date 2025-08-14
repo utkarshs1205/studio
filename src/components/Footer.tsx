@@ -34,7 +34,7 @@ export function Footer() {
             <Link href="/" className="flex items-center">
                <span className="font-bold text-lg">Grow Media</span>
             </Link>
-            <p className="text-muted-foreground">We blend creativity with strategy to elevate your social media presence.</p>
+            <p className="text-muted-foreground">"From Business Stories to Business Glory"</p>
             <div className="flex space-x-4">
               <Link href="https://www.instagram.com/grow.media.co" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors"><Instagram className="h-6 w-6" /></Link>
               <Link href="https://www.facebook.com/grow.media.co" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors"><Facebook className="h-6 w-6" /></Link>
