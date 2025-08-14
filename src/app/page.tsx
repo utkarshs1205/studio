@@ -278,6 +278,40 @@ function PackagesSection() {
   );
 }
 
+function SocialMediaPackagesSection() {
+  return (
+    <section id="social-media-packages" className="py-16 md:py-24 bg-background">
+      <div className="container mx-auto px-4">
+        <div className="relative rounded-lg overflow-hidden group max-w-lg mx-auto aspect-square">
+          <Image 
+            src={`https://placehold.co/800x800.png`} 
+            alt="Social Media Packages" 
+            width={800}
+            height={800}
+            className="w-full h-full object-cover"
+            data-ai-hint="camera laptop desk"
+          />
+          <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center text-center p-4">
+            <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight">
+              SOCIAL MEDIA
+            </h2>
+            <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight mb-6">
+              PACKAGES
+            </h2>
+            <div className="flex items-center space-x-4">
+              <span className="text-4xl md:text-6xl font-bold text-white">GM</span>
+              <div className="border-l-2 border-white pl-4">
+                <span className="text-md md:text-xl font-light text-white tracking-widest block">GROW</span>
+                <span className="text-md md:text-xl font-light text-white tracking-widest block">MEDIA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function PlatformsSection() {
   const platforms = [
     { name: 'Instagram', icon: Instagram, href: 'https://www.instagram.com/grow.media.co' },
@@ -391,6 +425,7 @@ export default function Home() {
       <ServicesSection />
       <ClientsSection />
       <PackagesSection />
+      <SocialMediaPackagesSection />
       <PlatformsSection />
       <ContactSection />
     </>
