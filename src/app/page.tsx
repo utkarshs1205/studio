@@ -145,6 +145,9 @@ function ClientsSection() {
 function PackagesSection() {
   const packages = [
     {
+      type: "branding",
+    },
+    {
       type: "service",
       name: "Starter",
       price: "20,000",
@@ -185,9 +188,6 @@ function PackagesSection() {
       ],
       isPopular: false,
     },
-    {
-      type: "branding",
-    }
   ];
 
   return (
@@ -204,7 +204,7 @@ function PackagesSection() {
             align: "start",
             loop: true,
           }}
-          className="w-full"
+          className="w-full max-w-sm md:max-w-2xl lg:max-w-4xl mx-auto relative"
         >
           <CarouselContent>
             {packages.map((pkg, index) => (
@@ -271,8 +271,8 @@ function PackagesSection() {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious className="hidden md:flex" />
-          <CarouselNext className="hidden md:flex" />
+          <CarouselPrevious className="absolute -left-4 md:-left-8 top-1/2 -translate-y-1/2 z-10" />
+          <CarouselNext className="absolute -right-4 md:-right-8 top-1/2 -translate-y-1/2 z-10" />
         </Carousel>
       </div>
     </section>
