@@ -153,10 +153,15 @@ function PackagesSection() {
       price: "20,000",
       period: "/month",
       features: [
-        "Social Media Strategy",
-        "Basic Content Creation",
-        "Monthly Reporting",
-        "Community Engagement",
+        "Primary Logo",
+        "Secondary Logo",
+        "Submark",
+        "Favicon",
+        "Colour Palette + Typography",
+        "Business Card",
+        "Brand Guidelines",
+        "Visual Mood Board",
+        "letter Head",
       ],
       isPopular: false,
     },
@@ -397,3 +402,5 @@ export default function Home() {
     </>
   );
 }
+
+    
