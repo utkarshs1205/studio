@@ -11,6 +11,7 @@ import type { Service, TeamMember } from "@/lib/types";
 import { ContactForm } from "@/components/ContactForm";
 import { Mail, Phone, Instagram, Facebook, Twitter, Linkedin, Youtube, Check } from "lucide-react";
 import { useState, useEffect } from "react";
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 
 
 function HeroSection() {
@@ -144,6 +145,7 @@ function ClientsSection() {
 function PackagesSection() {
   const packages = [
     {
+      type: "service",
       name: "Starter",
       price: "20,000",
       period: "/month",
@@ -156,6 +158,7 @@ function PackagesSection() {
       isPopular: false,
     },
     {
+      type: "service",
       name: "Growth",
       price: "40,000",
       period: "/month",
@@ -169,6 +172,7 @@ function PackagesSection() {
       isPopular: true,
     },
     {
+      type: "service",
       name: "Scale",
       price: "60,000",
       period: "/month",
@@ -181,6 +185,9 @@ function PackagesSection() {
       ],
       isPopular: false,
     },
+    {
+      type: "branding",
+    }
   ];
 
   return (
@@ -192,78 +199,85 @@ function PackagesSection() {
             Choose the perfect plan to elevate your brand's social media presence.
           </p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
-          {packages.map((pkg) => (
-            <Card key={pkg.name} className={`flex flex-col rounded-lg overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-2xl ${pkg.isPopular ? 'border-2 border-primary shadow-xl' : 'border'}`}>
-                {pkg.isPopular && (
-                    <div className="bg-primary text-primary-foreground text-center py-2 text-sm font-bold">
-                        Most Popular
+        <Carousel
+          opts={{
+            align: "start",
+            loop: true,
+          }}
+          className="w-full"
+        >
+          <CarouselContent>
+            {packages.map((pkg, index) => (
+              <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+                <div className="p-1 h-full">
+                  {pkg.type === 'service' ? (
+                    <Card className={`flex flex-col h-full rounded-lg overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-2xl ${pkg.isPopular ? 'border-2 border-primary shadow-xl' : 'border'}`}>
+                      {pkg.isPopular && (
+                          <div className="bg-primary text-primary-foreground text-center py-2 text-sm font-bold">
+                              Most Popular
+                          </div>
+                      )}
+                      <CardHeader className="p-6 text-center">
+                          <CardTitle className="text-2xl font-bold text-foreground">{pkg.name}</CardTitle>
+                          <div className="mt-4">
+                              <span className="text-4xl font-extrabold text-foreground">₹{pkg.price}</span>
+                              <span className="text-md font-medium text-muted-foreground">{pkg.period}</span>
+                          </div>
+                      </CardHeader>
+                      <CardContent className="flex-grow p-6 pt-0">
+                          <ul className="space-y-4">
+                              {pkg.features?.map((feature, i) => (
+                                  <li key={i} className="flex items-center">
+                                      <Check className="h-5 w-5 text-green-500 mr-3" />
+                                      <span className="text-muted-foreground">{feature}</span>
+                                  </li>
+                              ))}
+                          </ul>
+                      </CardContent>
+                      <div className="p-6 pt-0 mt-auto">
+                          <Button asChild size="lg" className={`w-full ${pkg.isPopular ? 'bg-primary hover:bg-primary/90' : 'bg-primary/80 hover:bg-primary'} text-primary-foreground`}>
+                              <Link href="#contact">Choose Plan</Link>
+                          </Button>
+                      </div>
+                    </Card>
+                  ) : (
+                    <div className="relative rounded-lg overflow-hidden group h-full">
+                      <Image 
+                        src="https://placehold.co/1200x800.png" 
+                        alt="Branding Packages" 
+                        width={1200}
+                        height={800}
+                        className="w-full h-full object-cover"
+                        data-ai-hint="branding product packaging"
+                      />
+                      <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center text-center p-4">
+                        <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight">
+                          BRANDING
+                        </h2>
+                        <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight mb-6">
+                          PACKAGES
+                        </h2>
+                        <div className="flex items-center space-x-4">
+                          <span className="text-4xl md:text-6xl font-bold text-white">GM</span>
+                          <div className="border-l-2 border-white pl-4">
+                            <span className="text-md md:text-xl font-light text-white tracking-widest block">GROW</span>
+                            <span className="text-md md:text-xl font-light text-white tracking-widest block">MEDIA</span>
+                          </div>
+                        </div>
+                      </div>
                     </div>
-                )}
-                <CardHeader className="p-6 text-center">
-                    <CardTitle className="text-2xl font-bold text-foreground">{pkg.name}</CardTitle>
-                    <div className="mt-4">
-                        <span className="text-4xl font-extrabold text-foreground">₹{pkg.price}</span>
-                        <span className="text-md font-medium text-muted-foreground">{pkg.period}</span>
-                    </div>
-                </CardHeader>
-                <CardContent className="flex-grow p-6 pt-0">
-                    <ul className="space-y-4">
-                        {pkg.features.map((feature, i) => (
-                            <li key={i} className="flex items-center">
-                                <Check className="h-5 w-5 text-green-500 mr-3" />
-                                <span className="text-muted-foreground">{feature}</span>
-                            </li>
-                        ))}
-                    </ul>
-                </CardContent>
-                <div className="p-6 pt-0 mt-auto">
-                    <Button asChild size="lg" className={`w-full ${pkg.isPopular ? 'bg-primary hover:bg-primary/90' : 'bg-primary/80 hover:bg-primary'} text-primary-foreground`}>
-                        <Link href="#contact">Choose Plan</Link>
-                    </Button>
+                  )}
                 </div>
-            </Card>
-          ))}
-        </div>
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+          <CarouselPrevious className="hidden md:flex" />
+          <CarouselNext className="hidden md:flex" />
+        </Carousel>
       </div>
     </section>
   );
 }
-
-function BrandingPackagesSection() {
-  return (
-    <section id="branding-packages" className="py-16 md:py-24 bg-background">
-      <div className="container mx-auto px-4">
-        <div className="relative rounded-lg overflow-hidden group">
-          <Image 
-            src="https://placehold.co/1200x800.png" 
-            alt="Branding Packages" 
-            width={1200}
-            height={800}
-            className="w-full h-auto object-cover"
-            data-ai-hint="branding product packaging"
-          />
-          <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center text-center p-4">
-            <h2 className="text-4xl md:text-6xl font-extrabold text-white tracking-tight">
-              BRANDING
-            </h2>
-            <h2 className="text-4xl md:text-6xl font-extrabold text-white tracking-tight mb-8">
-              PACKAGES
-            </h2>
-            <div className="flex items-center space-x-4">
-              <span className="text-6xl md:text-8xl font-bold text-white">GM</span>
-              <div className="border-l-2 border-white pl-4">
-                <span className="text-xl md:text-2xl font-light text-white tracking-widest block">GROW</span>
-                <span className="text-xl md:text-2xl font-light text-white tracking-widest block">MEDIA</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-}
-
 
 function PlatformsSection() {
   const platforms = [
@@ -272,7 +286,7 @@ function PlatformsSection() {
   ];
 
   return (
-    <section id="platforms" className="py-16 md:py-24 bg-secondary">
+    <section id="platforms" className="py-16 md:py-24 bg-background">
       <div className="container mx-auto px-4 text-center">
         <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">Platforms We Master</h2>
         <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-12">
@@ -280,7 +294,7 @@ function PlatformsSection() {
         </p>
         <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-2 gap-6 max-w-lg mx-auto mb-12">
           {platforms.map((platform) => (
-            <Link key={platform.name} href={platform.href} target="_blank" rel="noopener noreferrer" className="bg-background p-4 md:p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 flex items-center justify-center gap-3 hover:scale-105 transform">
+            <Link key={platform.name} href={platform.href} target="_blank" rel="noopener noreferrer" className="bg-secondary p-4 md:p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 flex items-center justify-center gap-3 hover:scale-105 transform">
               <platform.icon className="h-6 w-6 md:h-7 md:w-7 text-primary" />
               <span className="font-semibold text-foreground text-sm md:text-base">{platform.name}</span>
             </Link>
@@ -378,11 +392,8 @@ export default function Home() {
       <ServicesSection />
       <ClientsSection />
       <PackagesSection />
-      <BrandingPackagesSection />
       <PlatformsSection />
       <ContactSection />
     </>
   );
 }
-
-    
