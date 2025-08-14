@@ -148,19 +148,6 @@ function PackagesSection() {
       type: "branding",
     },
     {
-      type: "basic",
-      features: [
-        "2 Posts Per Week",
-        "2-3 Stories Per Week",
-        "1 Reel Per Week",
-        "Relevant Captions",
-        "Hashtag Strategy",
-        "Content Calendar (With Time & Date)",
-        "Consistent Posting",
-        "Instagram & Facebook Handling",
-      ]
-    },
-    {
       type: "service",
       name: "Starter",
       price: "20,000",
@@ -199,6 +186,22 @@ function PackagesSection() {
         "Brand Presentation",
       ],
       isPopular: true,
+    },
+     {
+      type: "social-media",
+    },
+    {
+      type: "basic",
+      features: [
+        "2 Posts Per Week",
+        "2-3 Stories Per Week",
+        "1 Reel Per Week",
+        "Relevant Captions",
+        "Hashtag Strategy",
+        "Content Calendar (With Time & Date)",
+        "Consistent Posting",
+        "Instagram & Facebook Handling",
+      ]
     },
   ];
 
@@ -301,6 +304,32 @@ function PackagesSection() {
                             </ul>
                         </div>
                     </div>
+                  ) : pkg.type === 'social-media' ? (
+                    <div className="relative rounded-lg overflow-hidden group h-full aspect-[4/5] md:aspect-auto">
+                      <Image 
+                        src={`https://placehold.co/800x1000.png`} 
+                        alt="Social Media Packages" 
+                        width={800}
+                        height={1000}
+                        className="w-full h-full object-cover"
+                        data-ai-hint="camera laptop desk"
+                      />
+                      <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center text-center p-4">
+                        <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight">
+                          SOCIAL MEDIA
+                        </h2>
+                        <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight mb-6">
+                          PACKAGES
+                        </h2>
+                        <div className="flex items-center space-x-4">
+                          <span className="text-4xl md:text-6xl font-bold text-white">GM</span>
+                          <div className="border-l-2 border-white pl-4">
+                            <span className="text-md md:text-xl font-light text-white tracking-widest block">GROW</span>
+                            <span className="text-md md:text-xl font-light text-white tracking-widest block">MEDIA</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
                   ) : null }
                 </div>
               </CarouselItem>
@@ -309,40 +338,6 @@ function PackagesSection() {
           <CarouselPrevious className="absolute left-0 -translate-x-1/2 md:-left-4 top-1/2 -translate-y-1/2 z-10" />
           <CarouselNext className="absolute right-0 translate-x-1/2 md:-right-4 top-1/2 -translate-y-1/2 z-10" />
         </Carousel>
-      </div>
-    </section>
-  );
-}
-
-function SocialMediaPackagesSection() {
-  return (
-    <section id="social-media-packages" className="py-16 md:py-24 bg-background">
-      <div className="container mx-auto px-4">
-        <div className="relative rounded-lg overflow-hidden group max-w-lg mx-auto aspect-square">
-          <Image 
-            src={`https://placehold.co/800x800.png`} 
-            alt="Social Media Packages" 
-            width={800}
-            height={800}
-            className="w-full h-full object-cover"
-            data-ai-hint="camera laptop desk"
-          />
-          <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center text-center p-4">
-            <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight">
-              SOCIAL MEDIA
-            </h2>
-            <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight mb-6">
-              PACKAGES
-            </h2>
-            <div className="flex items-center space-x-4">
-              <span className="text-4xl md:text-6xl font-bold text-white">GM</span>
-              <div className="border-l-2 border-white pl-4">
-                <span className="text-md md:text-xl font-light text-white tracking-widest block">GROW</span>
-                <span className="text-md md:text-xl font-light text-white tracking-widest block">MEDIA</span>
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
   );
@@ -461,12 +456,8 @@ export default function Home() {
       <ServicesSection />
       <ClientsSection />
       <PackagesSection />
-      <SocialMediaPackagesSection />
       <PlatformsSection />
       <ContactSection />
     </>
   );
 }
-
-    
-    
