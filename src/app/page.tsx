@@ -299,19 +299,21 @@ function SocialMediaPackagesSection() {
       isPopular: false,
     },
     {
-        type: "intermediate",
-        features: [
-            "6 Posts Per Week",
-            "6-7 Stories Per Week",
-            "3 Reel Per Week",
-            "Relevant Captions",
-            "Hashtag Strategy",
-            "Content Calendar (With Time & Date)",
-            "Ads Campaign Management",
-            "Update With Ads Reports",
-            "Consistent Posting",
-            "Instagram & Facebook Handling"
-        ]
+      type: "intermediate",
+      name: "Intermediate",
+      features: [
+          "6 Posts Per Week",
+          "6-7 Stories Per Week",
+          "3 Reel Per Week",
+          "Relevant Captions",
+          "Hashtag Strategy",
+          "Content Calendar (With Time & Date)",
+          "Ads Campaign Management",
+          "Update With Ads Reports",
+          "Consistent Posting",
+          "Instagram & Facebook Handling"
+      ],
+      isPopular: true,
     }
   ];
 
@@ -333,10 +335,15 @@ function SocialMediaPackagesSection() {
         >
           <CarouselContent>
             {socialPackages.map((pkg, index) => (
-              <CarouselItem key={index} className="md:basis-1/2">
+              <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
                 <div className="p-1 h-full">
-                  {pkg.type === 'basic' ? (
-                     <Card className={`flex flex-col h-full rounded-lg overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-2xl border`}>
+                  {pkg.type === 'basic' || pkg.type === 'intermediate' ? (
+                     <Card className={`flex flex-col h-full rounded-lg overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-2xl ${pkg.isPopular ? 'border-2 border-primary shadow-xl' : 'border'}`}>
+                       {pkg.isPopular && (
+                          <div className="bg-primary text-primary-foreground text-center py-2 text-sm font-bold">
+                              Most Popular
+                          </div>
+                      )}
                         <CardHeader className="p-6 text-center">
                             <CardTitle className="text-2xl font-bold text-foreground">{pkg.name}</CardTitle>
                         </CardHeader>
@@ -351,28 +358,13 @@ function SocialMediaPackagesSection() {
                             </ul>
                         </CardContent>
                         <div className="p-6 pt-0 mt-auto">
-                            <Button asChild size="lg" className={`w-full bg-primary/80 hover:bg-primary text-primary-foreground`}>
+                            <Button asChild size="lg" className={`w-full ${pkg.isPopular ? 'bg-primary hover:bg-primary/90' : 'bg-primary/80 hover:bg-primary'} text-primary-foreground`}>
                                 <Link href="#contact">Choose Plan</Link>
                             </Button>
                         </div>
                       </Card>
-                  ) : pkg.type === 'intermediate' ? (
-                    <div className="relative rounded-lg overflow-hidden group h-full aspect-[4/5] bg-black text-white">
-                        <div className="absolute inset-0 flex flex-col items-center justify-center text-center p-4">
-                            <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-6">
-                                INTERMEDIATE PACKAGE
-                            </h2>
-                            <ul className="space-y-2 text-left">
-                                {pkg.features?.map((feature, i) => (
-                                    <li key={i} className="flex items-center">
-                                        <span className="text-md md:text-lg font-light">{feature}</span>
-                                    </li>
-                                ))}
-                            </ul>
-                        </div>
-                    </div>
                   ) : pkg.type === 'social-media' ? (
-                    <div className="relative rounded-lg overflow-hidden group h-full aspect-[4/5]">
+                    <div className="relative rounded-lg overflow-hidden group h-full aspect-[4/5] md:aspect-auto">
                       <Image 
                         src={`https://placehold.co/800x1000.png`} 
                         alt="Social Media Packages" 
@@ -534,4 +526,5 @@ export default function Home() {
     
 
     
+
 
