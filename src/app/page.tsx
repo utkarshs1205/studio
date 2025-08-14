@@ -93,15 +93,6 @@ function ServicesSection() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service: Service, index: number) => (
-             service.title === 'Social Media Strategy' ? (
-              <div key={service.title} className="flex flex-col text-center items-center p-6 md:p-8 bg-secondary">
-                <div className="p-4 bg-background rounded-full mb-5 border">
-                    <service.icon className="w-8 h-8 text-foreground" />
-                </div>
-                <h3 className="text-xl md:text-2xl font-bold text-foreground">{service.title}</h3>
-                <p className="text-muted-foreground leading-relaxed mt-4">{service.description}</p>
-              </div>
-            ) : (
             <Card key={service.title} className="flex flex-col text-center items-center p-6 md:p-8 border-2 hover:border-primary hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 bg-background">
               <div className="p-5 bg-primary/10 rounded-full mb-5 transition-transform duration-300 group-hover:scale-110">
                 <service.icon className="w-8 h-8 md:w-10 md:h-10 text-primary" />
@@ -113,7 +104,6 @@ function ServicesSection() {
                 <p className="text-muted-foreground leading-relaxed">{service.description}</p>
               </CardContent>
             </Card>
-            )
           ))}
         </div>
       </div>
@@ -536,6 +526,7 @@ export default function Home() {
     
 
     
+
 
 
 
