@@ -59,10 +59,6 @@ export function Header() {
                   <Link href="/" className="flex items-center" onClick={() => setIsOpen(false)}>
                      <span className="font-bold text-lg">Grow Media</span>
                   </Link>
-                  <Button variant="ghost" size="icon" onClick={() => setIsOpen(false)}>
-                    <X className="h-6 w-6" />
-                    <span className="sr-only">Close menu</span>
-                  </Button>
                 </div>
                 <nav className="flex flex-col gap-4">
                   {navItems.map((item: NavItem) => (
