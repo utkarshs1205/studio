@@ -203,7 +203,7 @@ function PackagesSection() {
             align: "start",
             loop: false,
           }}
-          className="w-full max-w-sm md:max-w-2xl lg:max-w-4xl mx-auto relative"
+          className="w-full max-w-[300px] sm:max-w-xs md:max-w-2xl lg:max-w-4xl mx-auto relative"
         >
           <CarouselContent>
             {packages.map((pkg, index) => (
@@ -224,11 +224,11 @@ function PackagesSection() {
                           </div>
                       </CardHeader>
                       <CardContent className="flex-grow p-6 pt-0">
-                          <ul className="space-y-4">
+                          <ul className="space-y-3 sm:space-y-4">
                               {pkg.features?.map((feature, i) => (
-                                  <li key={i} className="flex items-center">
-                                      <Check className="h-5 w-5 text-green-500 mr-3" />
-                                      <span className="text-muted-foreground">{feature}</span>
+                                  <li key={i} className="flex items-start">
+                                      <Check className="h-5 w-5 text-green-500 mr-3 mt-0.5 shrink-0" />
+                                      <span className="text-muted-foreground text-sm">{feature}</span>
                                   </li>
                               ))}
                           </ul>
@@ -240,11 +240,11 @@ function PackagesSection() {
                       </div>
                     </Card>
                   ) : (
-                    <div className="relative rounded-lg overflow-hidden group h-full">
+                    <div className="relative rounded-lg overflow-hidden group h-full aspect-square md:aspect-auto">
                       <Image 
-                        src="https://placehold.co/1200x800.png" 
+                        src="https://placehold.co/800x800.png" 
                         alt="Branding Packages" 
-                        width={1200}
+                        width={800}
                         height={800}
                         className="w-full h-full object-cover"
                         data-ai-hint="branding product packaging"
@@ -270,8 +270,8 @@ function PackagesSection() {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious className="absolute -left-4 md:-left-8 top-1/2 -translate-y-1/2 z-10" />
-          <CarouselNext className="absolute -right-4 md:-right-8 top-1/2 -translate-y-1/2 z-10" />
+          <CarouselPrevious className="absolute left-0 md:-left-8 top-1/2 -translate-y-1/2 z-10" />
+          <CarouselNext className="absolute right-0 md:-right-8 top-1/2 -translate-y-1/2 z-10" />
         </Carousel>
       </div>
     </section>
@@ -396,6 +396,3 @@ export default function Home() {
     </>
   );
 }
-
-    
-
