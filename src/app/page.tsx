@@ -187,20 +187,6 @@ function PackagesSection() {
       ],
       isPopular: true,
     },
-    {
-      type: "service",
-      name: "Scale",
-      price: "60,000",
-      period: "/month",
-      features: [
-        "Everything in Growth",
-        "Full-scale Paid Ads",
-        "Dedicated Account Manager",
-        "Weekly Strategy Calls",
-        "Advanced Analytics",
-      ],
-      isPopular: false,
-    },
   ];
 
   return (
@@ -412,3 +398,4 @@ export default function Home() {
 }
 
     
+
