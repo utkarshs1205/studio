@@ -281,11 +281,28 @@ function PackagesSection() {
 function SocialMediaPackagesSection() {
   const socialPackages = [
     {
-      type: "social-media",
+      type: "service",
+      name: "Social Media",
+      price: "20,000",
+      period: "/month",
+      features: [
+        "Primary Logo",
+        "Secondary Logo",
+        "Submark",
+        "Favicon",
+        "Colour Palette + Typography",
+        "Business Card",
+        "Brand Guidelines",
+        "Visual Mood Board",
+        "letter Head",
+      ],
+      isPopular: false,
     },
     {
-      type: "basic",
+      type: "service",
       name: "Basic",
+      price: "20,000",
+      period: "/month",
       features: [
         "2 Posts Per Week",
         "2-3 Stories Per Week",
@@ -299,8 +316,10 @@ function SocialMediaPackagesSection() {
       isPopular: false,
     },
     {
-      type: "intermediate",
+      type: "service",
       name: "Intermediate",
+      price: "40,000",
+      period: "/month",
       features: [
           "6 Posts Per Week",
           "6-7 Stories Per Week",
@@ -337,59 +356,35 @@ function SocialMediaPackagesSection() {
             {socialPackages.map((pkg, index) => (
               <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
                 <div className="p-1 h-full">
-                  {pkg.type === 'basic' || pkg.type === 'intermediate' ? (
-                     <Card className={`flex flex-col h-full rounded-lg overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-2xl ${pkg.isPopular ? 'border-2 border-primary shadow-xl' : 'border'}`}>
-                       {pkg.isPopular && (
-                          <div className="bg-primary text-primary-foreground text-center py-2 text-sm font-bold">
-                              Most Popular
-                          </div>
-                      )}
-                        <CardHeader className="p-6 text-center">
-                            <CardTitle className="text-2xl font-bold text-foreground">{pkg.name}</CardTitle>
-                        </CardHeader>
-                        <CardContent className="flex-grow p-6 pt-0">
-                            <ul className="space-y-3 sm:space-y-4">
-                                {pkg.features?.map((feature, i) => (
-                                    <li key={i} className="flex items-start">
-                                        <Check className="h-5 w-5 text-green-500 mr-3 mt-0.5 shrink-0" />
-                                        <span className="text-muted-foreground text-sm">{feature}</span>
-                                    </li>
-                                ))}
-                            </ul>
-                        </CardContent>
-                        <div className="p-6 pt-0 mt-auto">
-                            <Button asChild size="lg" className={`w-full ${pkg.isPopular ? 'bg-primary hover:bg-primary/90' : 'bg-primary/80 hover:bg-primary'} text-primary-foreground`}>
-                                <Link href="#contact">Choose Plan</Link>
-                            </Button>
+                  <Card className={`flex flex-col h-full rounded-lg overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-2xl ${pkg.isPopular ? 'border-2 border-primary shadow-xl' : 'border'}`}>
+                    {pkg.isPopular && (
+                        <div className="bg-primary text-primary-foreground text-center py-2 text-sm font-bold">
+                            Most Popular
                         </div>
-                      </Card>
-                  ) : pkg.type === 'social-media' ? (
-                    <div className="relative rounded-lg overflow-hidden group h-full aspect-[4/5] md:aspect-auto">
-                      <Image 
-                        src={`https://placehold.co/800x1000.png`} 
-                        alt="Social Media Packages" 
-                        width={800}
-                        height={1000}
-                        className="w-full h-full object-cover"
-                        data-ai-hint="camera laptop desk"
-                      />
-                      <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center text-center p-4">
-                        <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight">
-                          SOCIAL MEDIA
-                        </h2>
-                        <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight mb-6">
-                          PACKAGES
-                        </h2>
-                        <div className="flex items-center space-x-4">
-                          <span className="text-4xl md:text-6xl font-bold text-white">GM</span>
-                          <div className="border-l-2 border-white pl-4">
-                            <span className="text-md md:text-xl font-light text-white tracking-widest block">GROW</span>
-                            <span className="text-md md:text-xl font-light text-white tracking-widest block">MEDIA</span>
-                          </div>
+                    )}
+                    <CardHeader className="p-6 text-center">
+                        <CardTitle className="text-2xl font-bold text-foreground">{pkg.name}</CardTitle>
+                        <div className="mt-4">
+                            <span className="text-4xl font-extrabold text-foreground">₹{pkg.price}</span>
+                            <span className="text-md font-medium text-muted-foreground">{pkg.period}</span>
                         </div>
-                      </div>
+                    </CardHeader>
+                    <CardContent className="flex-grow p-6 pt-0">
+                        <ul className="space-y-3 sm:space-y-4">
+                            {pkg.features?.map((feature, i) => (
+                                <li key={i} className="flex items-start">
+                                    <Check className="h-5 w-5 text-green-500 mr-3 mt-0.5 shrink-0" />
+                                    <span className="text-muted-foreground text-sm">{feature}</span>
+                                </li>
+                            ))}
+                        </ul>
+                    </CardContent>
+                    <div className="p-6 pt-0 mt-auto">
+                        <Button asChild size="lg" className={`w-full ${pkg.isPopular ? 'bg-primary hover:bg-primary/90' : 'bg-primary/80 hover:bg-primary'} text-primary-foreground`}>
+                            <Link href="#contact">Choose Plan</Link>
+                        </Button>
                     </div>
-                  ) : null }
+                  </Card>
                 </div>
               </CarouselItem>
             ))}
@@ -526,6 +521,7 @@ export default function Home() {
     
 
     
+
 
 
 
