@@ -307,62 +307,74 @@ function SocialMediaPackagesSection() {
             Specific plans for your social media needs.
           </p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-          {socialPackages.map((pkg, index) => (
-            <div key={index} className="p-1 h-full">
-              {pkg.type === 'basic' ? (
-                <div className="relative rounded-lg overflow-hidden group h-full aspect-[4/5]">
-                    <Image
-                        src={`https://placehold.co/800x1000.png`}
-                        alt="Basic Packages"
+        <Carousel
+          opts={{
+            align: "start",
+            loop: false,
+          }}
+          className="w-full max-w-[300px] sm:max-w-xs md:max-w-2xl lg:max-w-4xl mx-auto relative"
+        >
+          <CarouselContent>
+            {socialPackages.map((pkg, index) => (
+              <CarouselItem key={index} className="md:basis-1/2">
+                <div className="p-1 h-full">
+                  {pkg.type === 'basic' ? (
+                    <div className="relative rounded-lg overflow-hidden group h-full aspect-[4/5]">
+                        <Image
+                            src={`https://placehold.co/800x1000.png`}
+                            alt="Basic Packages"
+                            width={800}
+                            height={1000}
+                            className="w-full h-full object-cover"
+                            data-ai-hint="social media feed"
+                        />
+                        <div className="absolute inset-0 bg-black/60 flex flex-col items-center justify-center text-center p-4">
+                            <h2 className="text-2xl md:text-3xl font-extrabold text-white tracking-tight mb-6">
+                                BASIC PACKAGES
+                            </h2>
+                            <ul className="space-y-2 text-left">
+                                {pkg.features?.map((feature, i) => (
+                                    <li key={i} className="flex items-center">
+                                        <span className="text-md md:text-lg font-light text-white">{feature}</span>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+                    </div>
+                  ) : pkg.type === 'social-media' ? (
+                    <div className="relative rounded-lg overflow-hidden group h-full aspect-[4/5]">
+                      <Image 
+                        src={`https://placehold.co/800x1000.png`} 
+                        alt="Social Media Packages" 
                         width={800}
                         height={1000}
                         className="w-full h-full object-cover"
-                        data-ai-hint="social media feed"
-                    />
-                    <div className="absolute inset-0 bg-black/60 flex flex-col items-center justify-center text-center p-4">
-                        <h2 className="text-2xl md:text-3xl font-extrabold text-white tracking-tight mb-6">
-                            BASIC PACKAGES
+                        data-ai-hint="camera laptop desk"
+                      />
+                      <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center text-center p-4">
+                        <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight">
+                          SOCIAL MEDIA
                         </h2>
-                        <ul className="space-y-2 text-left">
-                            {pkg.features?.map((feature, i) => (
-                                <li key={i} className="flex items-center">
-                                    <span className="text-md md:text-lg font-light text-white">{feature}</span>
-                                </li>
-                            ))}
-                        </ul>
-                    </div>
-                </div>
-              ) : pkg.type === 'social-media' ? (
-                <div className="relative rounded-lg overflow-hidden group h-full aspect-[4/5]">
-                  <Image 
-                    src={`https://placehold.co/800x1000.png`} 
-                    alt="Social Media Packages" 
-                    width={800}
-                    height={1000}
-                    className="w-full h-full object-cover"
-                    data-ai-hint="camera laptop desk"
-                  />
-                  <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center text-center p-4">
-                    <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight">
-                      SOCIAL MEDIA
-                    </h2>
-                    <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight mb-6">
-                      PACKAGES
-                    </h2>
-                    <div className="flex items-center space-x-4">
-                      <span className="text-4xl md:text-6xl font-bold text-white">GM</span>
-                      <div className="border-l-2 border-white pl-4">
-                        <span className="text-md md:text-xl font-light text-white tracking-widest block">GROW</span>
-                        <span className="text-md md:text-xl font-light text-white tracking-widest block">MEDIA</span>
+                        <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight mb-6">
+                          PACKAGES
+                        </h2>
+                        <div className="flex items-center space-x-4">
+                          <span className="text-4xl md:text-6xl font-bold text-white">GM</span>
+                          <div className="border-l-2 border-white pl-4">
+                            <span className="text-md md:text-xl font-light text-white tracking-widest block">GROW</span>
+                            <span className="text-md md:text-xl font-light text-white tracking-widest block">MEDIA</span>
+                          </div>
+                        </div>
                       </div>
                     </div>
-                  </div>
+                  ) : null }
                 </div>
-              ) : null }
-            </div>
-          ))}
-        </div>
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+          <CarouselPrevious className="absolute left-0 -translate-x-1/2 md:-left-4 top-1/2 -translate-y-1/2 z-10" />
+          <CarouselNext className="absolute right-0 translate-x-1/2 md:-right-4 top-1/2 -translate-y-1/2 z-10" />
+        </Carousel>
       </div>
     </section>
   );
@@ -490,3 +502,4 @@ export default function Home() {
 }
 
     
+
