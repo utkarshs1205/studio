@@ -296,6 +296,21 @@ function SocialMediaPackagesSection() {
         "Instagram & Facebook Handling",
       ]
     },
+    {
+        type: "intermediate",
+        features: [
+            "6 Posts Per Week",
+            "6-7 Stories Per Week",
+            "3 Reel Per Week",
+            "Relevant Captions",
+            "Hashtag Strategy",
+            "Content Calendar (With Time & Date)",
+            "Ads Campaign Management",
+            "Update With Ads Reports",
+            "Consistent Posting",
+            "Instagram & Facebook Handling"
+        ]
+    }
   ];
 
   return (
@@ -336,6 +351,21 @@ function SocialMediaPackagesSection() {
                                 {pkg.features?.map((feature, i) => (
                                     <li key={i} className="flex items-center">
                                         <span className="text-md md:text-lg font-light text-white">{feature}</span>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+                    </div>
+                  ) : pkg.type === 'intermediate' ? (
+                    <div className="relative rounded-lg overflow-hidden group h-full aspect-[4/5] bg-black text-white">
+                        <div className="absolute inset-0 flex flex-col items-center justify-center text-center p-4">
+                            <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-6">
+                                INTERMEDIATE PACKAGE
+                            </h2>
+                            <ul className="space-y-2 text-left">
+                                {pkg.features?.map((feature, i) => (
+                                    <li key={i} className="flex items-center">
+                                        <span className="text-md md:text-lg font-light">{feature}</span>
                                     </li>
                                 ))}
                             </ul>
@@ -503,3 +533,4 @@ export default function Home() {
 
     
 
+    
