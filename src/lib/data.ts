@@ -5,6 +5,7 @@ export const navItems: NavItem[] = [
   { title: 'About', href: '#about' },
   { title: 'Services', href: '#services' },
   { title: 'Clients', href: '#clients' },
+  { title: 'Packages', href: '#packages' },
   { title: 'Contact', href: '#contact' },
 ];
 

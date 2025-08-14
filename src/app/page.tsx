@@ -9,7 +9,7 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { services, teamMembers } from "@/lib/data";
 import type { Service, TeamMember } from "@/lib/types";
 import { ContactForm } from "@/components/ContactForm";
-import { Mail, Phone, Instagram, Facebook, Twitter, Linkedin, Youtube } from "lucide-react";
+import { Mail, Phone, Instagram, Facebook, Twitter, Linkedin, Youtube, Check } from "lucide-react";
 import { useState, useEffect } from "react";
 
 
@@ -33,8 +33,8 @@ function HeroSection() {
   return (
     <section className="py-20 md:py-32 bg-background overflow-hidden">
       <div className="container mx-auto text-center px-4">
-        <h1 className="text-4xl md:text-6xl font-extrabold text-foreground tracking-tight mb-6 h-24 md:h-24 flex items-center justify-center">
-          <span className="inline-block animate-typing border-r-4 border-r-primary pr-1">
+        <h1 className="text-4xl md:text-6xl font-extrabold text-foreground tracking-tight mb-6 h-24 md:h-auto flex items-center justify-center flex-wrap">
+          <span className="inline-block animate-typing border-r-4 border-r-primary pr-1 whitespace-nowrap">
             {text}
           </span>
         </h1>
@@ -141,6 +141,95 @@ function ClientsSection() {
   );
 }
 
+function PackagesSection() {
+  const packages = [
+    {
+      name: "Starter",
+      price: "20,000",
+      period: "/month",
+      features: [
+        "Social Media Strategy",
+        "Basic Content Creation",
+        "Monthly Reporting",
+        "Community Engagement",
+      ],
+      isPopular: false,
+    },
+    {
+      name: "Growth",
+      price: "40,000",
+      period: "/month",
+      features: [
+        "Everything in Starter",
+        "Advanced Content Creation",
+        "Paid Ads Management",
+        "Bi-weekly Reporting",
+        "Influencer Outreach",
+      ],
+      isPopular: true,
+    },
+    {
+      name: "Scale",
+      price: "60,000",
+      period: "/month",
+      features: [
+        "Everything in Growth",
+        "Full-scale Paid Ads",
+        "Dedicated Account Manager",
+        "Weekly Strategy Calls",
+        "Advanced Analytics",
+      ],
+      isPopular: false,
+    },
+  ];
+
+  return (
+    <section id="packages" className="py-16 md:py-24 bg-secondary">
+      <div className="container mx-auto px-4">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-foreground">Our Packages</h2>
+          <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mt-4">
+            Choose the perfect plan to elevate your brand's social media presence.
+          </p>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
+          {packages.map((pkg) => (
+            <Card key={pkg.name} className={`flex flex-col rounded-lg overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-2xl ${pkg.isPopular ? 'border-2 border-primary shadow-xl' : 'border'}`}>
+                {pkg.isPopular && (
+                    <div className="bg-primary text-primary-foreground text-center py-2 text-sm font-bold">
+                        Most Popular
+                    </div>
+                )}
+                <CardHeader className="p-6 text-center">
+                    <CardTitle className="text-2xl font-bold text-foreground">{pkg.name}</CardTitle>
+                    <div className="mt-4">
+                        <span className="text-4xl font-extrabold text-foreground">₹{pkg.price}</span>
+                        <span className="text-md font-medium text-muted-foreground">{pkg.period}</span>
+                    </div>
+                </CardHeader>
+                <CardContent className="flex-grow p-6 pt-0">
+                    <ul className="space-y-4">
+                        {pkg.features.map((feature, i) => (
+                            <li key={i} className="flex items-center">
+                                <Check className="h-5 w-5 text-green-500 mr-3" />
+                                <span className="text-muted-foreground">{feature}</span>
+                            </li>
+                        ))}
+                    </ul>
+                </CardContent>
+                <div className="p-6 pt-0 mt-auto">
+                    <Button asChild size="lg" className={`w-full ${pkg.isPopular ? 'bg-primary hover:bg-primary/90' : 'bg-primary/80 hover:bg-primary'} text-primary-foreground`}>
+                        <Link href="#contact">Choose Plan</Link>
+                    </Button>
+                </div>
+            </Card>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function PlatformsSection() {
   const platforms = [
     { name: 'Instagram', icon: Instagram, href: 'https://www.instagram.com/grow.media.co' },
@@ -148,15 +237,15 @@ function PlatformsSection() {
   ];
 
   return (
-    <section id="platforms" className="py-16 md:py-24 bg-secondary">
+    <section id="platforms" className="py-16 md:py-24 bg-background">
       <div className="container mx-auto px-4 text-center">
         <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">Platforms We Master</h2>
         <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-12">
-          We specialise in creating high-performing Facebook and Instagram ad campaigns that drive real results
+          We specialise in creating high-performing Facebook and Instagram ad campaigns that drive real results.
         </p>
         <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-2 gap-6 max-w-lg mx-auto mb-12">
           {platforms.map((platform) => (
-            <Link key={platform.name} href={platform.href} target="_blank" rel="noopener noreferrer" className="bg-background p-4 md:p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 flex items-center justify-center gap-3 hover:scale-105 transform">
+            <Link key={platform.name} href={platform.href} target="_blank" rel="noopener noreferrer" className="bg-secondary p-4 md:p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 flex items-center justify-center gap-3 hover:scale-105 transform">
               <platform.icon className="h-6 w-6 md:h-7 md:w-7 text-primary" />
               <span className="font-semibold text-foreground text-sm md:text-base">{platform.name}</span>
             </Link>
@@ -192,7 +281,7 @@ function WhatsAppIcon(props: React.SVGProps<SVGSVGElement>) {
 
 function ContactSection() {
     return (
-    <section id="contact" className="py-16 md:py-24 bg-background">
+    <section id="contact" className="py-16 md:py-24 bg-secondary">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12 md:mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground">Let's Talk</h2>
@@ -201,7 +290,7 @@ function ContactSection() {
           </p>
         </div>
         <div className="grid md:grid-cols-2 gap-16 items-start">
-          <div className="bg-secondary p-6 md:p-8 rounded-lg transition-shadow duration-300 hover:shadow-xl">
+          <div className="bg-background p-6 md:p-8 rounded-lg transition-shadow duration-300 hover:shadow-xl">
             <h3 className="text-2xl font-bold text-foreground mb-6">Contact Information</h3>
             <div className="space-y-6">
               <div className="flex items-start gap-4">
@@ -236,7 +325,7 @@ function ContactSection() {
               <Image src="https://placehold.co/800x600.png" fill={true} alt="Map to Grow Media office" data-ai-hint="city map" className="object-cover transition-transform duration-500 group-hover:scale-105" />
             </div>
           </div>
-          <div className="bg-secondary p-6 md:p-8 rounded-lg transition-shadow duration-300 hover:shadow-xl">
+          <div className="bg-background p-6 md:p-8 rounded-lg transition-shadow duration-300 hover:shadow-xl">
             <h3 className="text-2xl font-bold text-foreground mb-6">Send Us a Message</h3>
             <ContactForm />
           </div>
@@ -253,6 +342,7 @@ export default function Home() {
       <AboutSection />
       <ServicesSection />
       <ClientsSection />
+      <PackagesSection />
       <PlatformsSection />
       <ContactSection />
     </>
