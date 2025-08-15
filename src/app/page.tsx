@@ -286,8 +286,7 @@ function PackagesSection() {
                       <Image 
                         src={`https://placehold.co/800x1000.png`} 
                         alt="Branding Packages" 
-                        width={800}
-                        height={1000}
+                        fill
                         className="w-full h-full object-cover"
                         data-ai-hint="branding product packaging"
                       />
@@ -367,9 +366,8 @@ function PackagesSection() {
                     <div className="relative rounded-lg overflow-hidden group h-full aspect-[4/5.5] md:aspect-auto">
                       <Image 
                         src={`https://placehold.co/800x1100.png`} 
-                        alt="Social Media Packages" 
-                        width={800}
-                        height={1100}
+                        alt="Social Media Packages"
+                        fill
                         className="w-full h-full object-cover"
                         data-ai-hint="social media collage"
                       />
