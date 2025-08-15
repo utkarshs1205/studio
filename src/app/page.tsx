@@ -363,9 +363,9 @@ function PackagesSection() {
                     </div>
                   </Card>
                   ) : pkg.type === 'title' ? (
-                    <div className="relative rounded-lg overflow-hidden group h-full aspect-[4/5.5] md:aspect-auto">
+                    <div className="relative rounded-lg overflow-hidden group h-full aspect-[4/5] md:aspect-auto">
                       <Image 
-                        src={`https://placehold.co/800x1100.png`} 
+                        src={`https://placehold.co/800x1000.png`} 
                         alt="Social Media Packages"
                         fill
                         className="w-full h-full object-cover"
@@ -537,3 +537,4 @@ export default function Home() {
 
 
     
+
