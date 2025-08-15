@@ -196,7 +196,7 @@ function PackagesSection() {
     {
       type: "service",
       name: "Basic",
-      price: "20,000",
+      price: "14,999",
       period: "/month",
       features: [
         "2 Posts Per Week",
@@ -547,6 +547,8 @@ export default function Home() {
 
 
 
+
+    
 
     
 
