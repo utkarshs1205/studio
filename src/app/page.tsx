@@ -457,18 +457,19 @@ function WhatsAppIcon(props: React.SVGProps<SVGSVGElement>) {
     )
 }
 
-function WorldMap(props: React.SVGProps<SVGSVGElement>) {
+function ContactIllustration(props: React.SVGProps<SVGSVGElement>) {
     return (
         <svg
             {...props}
             xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 2048 1024"
+            viewBox="0 0 200 200"
             fill="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
         >
-            <path d="M1024 1024c-282.77 0-512-229.23-512-512s229.23-512 512-512 512 229.23 512 512-229.23 512-512 512zM896 608c0 16-4.26 32-15.36 48l-16.64 16.64c-10.45 10.45-22.61 15.36-35.31 15.36s-24.85-4.91-35.31-15.36l-16.64-16.64c-11.1-16-15.36-32-15.36-48s4.26-32 15.36-48l16.64-16.64c10.45-10.45 22.61-15.36 35.31-15.36s24.85 4.91 35.31 15.36l16.64 16.64c11.1 16 15.36 32 15.36 48zM1280 416c0 16-4.26 32-15.36 48l-16.64 16.64c-10.45 10.45-22.61 15.36-35.31 15.36s-24.85-4.91-35.31-15.36l-16.64-16.64c-11.1-16-15.36-32-15.36-48s4.26-32 15.36-48l16.64-16.64c10.45-10.45 22.61-15.36 35.31-15.36s24.85 4.91 35.31 15.36l16.64 16.64c11.1 16 15.36 32 15.36 48zM1536 608c0 16-4.26 32-15.36 48l-16.64 16.64c-10.45 10.45-22.61 15.36-35.31 15.36s-24.85-4.91-35.31-15.36l-16.64-16.64c-11.1-16-15.36-32-15.36-48s4.26-32 15.36-48l16.64-16.64c10.45-10.45 22.61-15.36 35.31-15.36s24.85 4.91 35.31 15.36l16.64 16.64c11.1 16 15.36 32 15.36 48zM1696.36 294.64c-12.9-12.9-28.98-19.36-48.36-19.36s-35.46 6.45-48.36 19.36l-16.64 16.64c-12.9 12.9-19.36 28.98-19.36 48.36s6.45 35.46 19.36 48.36l16.64 16.64c12.9 12.9 28.98 19.36 48.36 19.36s35.46-6.45 48.36-19.36l16.64-16.64c12.9-12.9 19.36-28.98 19.36-48.36s-6.45-35.46-19.36-48.36l-16.64-16.64z"/>
+            <g>
+                <rect fill="none" width="200" height="200"/>
+                <path d="M100,24c-42,0-76,34-76,76s34,76,76,76s76-34,76-76S142,24,100,24z M100,168c-37.4,0-68-30.6-68-68s30.6-68,68-68 s68,30.6,68,68S137.4,168,100,168z"/>
+                <path d="M126.3,132.8c-2.1-1.2-12.3-6.1-14.2-6.8c-1.9-0.7-3.3-1.2-4.7,1.2c-1.4,2.3-5.4,6.8-6.6,8.1c-1.2,1.4-2.4,1.5-4.5,0.4 c-2.1-1.2-8.8-3.2-16.7-10.3c-6.2-5.5-10.3-12.3-11.5-14.4c-1.2-2.1-0.1-3.2,1-4.2c1-0.9,2.1-2.3,3.2-3.4c1.1-1.2,1.5-2.1,2.3-3.4 c0.7-1.4,0.4-2.6-0.2-3.7c-0.6-1.2-4.7-11.2-6.4-15.3c-1.7-4.1-3.4-3.6-4.7-3.6c-1.2,0-2.6-0.2-4-0.2s-3.7,0.5-5.6,2.6 c-1.9,2.1-7.2,7-7.2,17.1c0,10.1,7.4,19.8,8.4,21.2c1,1.4,14.4,22.1,35.4,31.2c21,9.1,21,6.1,24.8,5.8c3.7-0.3,12.3-5,14-9.9 c1.7-4.8,1.7-8.9,1.2-9.9C129.8,133.5,128.4,133.3,126.3,132.8z"/>
+            </g>
         </svg>
     )
 }
@@ -516,8 +517,8 @@ function ContactSection() {
               </div>
             </div>
             <div className="mt-8 h-64 rounded-lg overflow-hidden relative group bg-muted/20 flex items-center justify-center p-4">
-              <WorldMap className="w-full h-full text-muted-foreground/40 opacity-50 group-hover:opacity-100 group-hover:text-primary/50 transition-all duration-500 transform group-hover:scale-110" />
-               <p className="absolute text-center font-bold text-foreground/80 text-lg">We're a global team!</p>
+              <ContactIllustration className="w-full h-full text-muted-foreground/40 opacity-50 group-hover:opacity-100 group-hover:text-primary/50 transition-all duration-500 transform group-hover:scale-110" />
+               <p className="absolute text-center font-bold text-foreground/80 text-lg">Get in touch!</p>
             </div>
           </div>
           <div className="bg-background p-6 md:p-8 rounded-lg transition-shadow duration-300 hover:shadow-xl">
@@ -543,32 +544,3 @@ export default function Home() {
     </>
   );
 }
-
-    
-
-    
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
-
-
-
-
-    
-
-    
-
-    
-
-    
