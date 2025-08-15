@@ -292,17 +292,17 @@ function PackagesSection() {
                         data-ai-hint="branding product packaging"
                       />
                       <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center text-center p-4">
-                        <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight">
+                        <h2 className="text-2xl md:text-3xl font-extrabold text-white tracking-tight">
                           BRANDING
                         </h2>
-                        <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight mb-6">
+                        <h2 className="text-2xl md:text-3xl font-extrabold text-white tracking-tight mb-4">
                           PACKAGES
                         </h2>
-                        <div className="flex items-center space-x-4">
-                          <span className="text-4xl md:text-6xl font-bold text-white">GM</span>
-                          <div className="border-l-2 border-white pl-4">
-                            <span className="text-md md:text-xl font-light text-white tracking-widest block">GROW</span>
-                            <span className="text-md md:text-xl font-light text-white tracking-widest block">MEDIA</span>
+                        <div className="flex items-center space-x-2">
+                          <span className="text-3xl md:text-5xl font-bold text-white">GM</span>
+                          <div className="border-l-2 border-white pl-2">
+                            <span className="text-sm md:text-base font-light text-white tracking-widest block">GROW</span>
+                            <span className="text-sm md:text-base font-light text-white tracking-widest block">MEDIA</span>
                           </div>
                         </div>
                       </div>
@@ -374,17 +374,17 @@ function PackagesSection() {
                         data-ai-hint="social media collage"
                       />
                       <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center text-center p-4">
-                        <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight">
+                        <h2 className="text-2xl md:text-3xl font-extrabold text-white tracking-tight">
                           SOCIAL MEDIA
                         </h2>
-                        <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight mb-6">
+                        <h2 className="text-2xl md:text-3xl font-extrabold text-white tracking-tight mb-4">
                           PACKAGES
                         </h2>
-                        <div className="flex items-center space-x-4">
-                          <span className="text-4xl md:text-6xl font-bold text-white">GM</span>
-                          <div className="border-l-2 border-white pl-4">
-                            <span className="text-md md:text-xl font-light text-white tracking-widest block">GROW</span>
-                            <span className="text-md md:text-xl font-light text-white tracking-widest block">MEDIA</span>
+                        <div className="flex items-center space-x-2">
+                          <span className="text-3xl md:text-5xl font-bold text-white">GM</span>
+                          <div className="border-l-2 border-white pl-2">
+                            <span className="text-sm md:text-base font-light text-white tracking-widest block">GROW</span>
+                            <span className="text-sm md:text-base font-light text-white tracking-widest block">MEDIA</span>
                           </div>
                         </div>
                       </div>
@@ -525,6 +525,7 @@ export default function Home() {
     
 
     
+
 
 
 
