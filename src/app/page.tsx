@@ -150,7 +150,7 @@ function PackagesSection() {
     {
       type: "service",
       name: "Starter",
-      price: "20,000",
+      price: "24,999",
       period: "/month",
       features: [
         "Primary Logo",
@@ -168,7 +168,7 @@ function PackagesSection() {
     {
       type: "service",
       name: "Growth",
-      price: "40,000",
+      price: "29,999",
       period: "/month",
       features: [
         "Primary Logo",
@@ -213,7 +213,7 @@ function PackagesSection() {
     {
       type: "service",
       name: "Intermediate",
-      price: "40,000",
+      price: "19,999",
       period: "/month",
       features: [
           "6 Posts Per Week",
@@ -232,7 +232,7 @@ function PackagesSection() {
     {
         type: 'service',
         name: 'Premium',
-        price: '60,000',
+        price: '25,999',
         period: '/month',
         features: [
           '6 Posts Per Week',
@@ -547,6 +547,8 @@ export default function Home() {
 
 
 
+
+    
 
     
 
