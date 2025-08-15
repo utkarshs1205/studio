@@ -457,6 +457,22 @@ function WhatsAppIcon(props: React.SVGProps<SVGSVGElement>) {
     )
 }
 
+function WorldMap(props: React.SVGProps<SVGSVGElement>) {
+    return (
+        <svg
+            {...props}
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 2048 1024"
+            fill="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+        >
+            <path d="M1024 1024c-282.77 0-512-229.23-512-512s229.23-512 512-512 512 229.23 512 512-229.23 512-512 512zM896 608c0 16-4.26 32-15.36 48l-16.64 16.64c-10.45 10.45-22.61 15.36-35.31 15.36s-24.85-4.91-35.31-15.36l-16.64-16.64c-11.1-16-15.36-32-15.36-48s4.26-32 15.36-48l16.64-16.64c10.45-10.45 22.61-15.36 35.31-15.36s24.85 4.91 35.31 15.36l16.64 16.64c11.1 16 15.36 32 15.36 48zM1280 416c0 16-4.26 32-15.36 48l-16.64 16.64c-10.45 10.45-22.61 15.36-35.31 15.36s-24.85-4.91-35.31-15.36l-16.64-16.64c-11.1-16-15.36-32-15.36-48s4.26-32 15.36-48l16.64-16.64c10.45-10.45 22.61-15.36 35.31-15.36s24.85 4.91 35.31 15.36l16.64 16.64c11.1 16 15.36 32 15.36 48zM1536 608c0 16-4.26 32-15.36 48l-16.64 16.64c-10.45 10.45-22.61 15.36-35.31 15.36s-24.85-4.91-35.31-15.36l-16.64-16.64c-11.1-16-15.36-32-15.36-48s4.26-32 15.36-48l16.64-16.64c10.45-10.45 22.61-15.36 35.31-15.36s24.85 4.91 35.31 15.36l16.64 16.64c11.1 16 15.36 32 15.36 48zM1696.36 294.64c-12.9-12.9-28.98-19.36-48.36-19.36s-35.46 6.45-48.36 19.36l-16.64 16.64c-12.9 12.9-19.36 28.98-19.36 48.36s6.45 35.46 19.36 48.36l16.64 16.64c12.9 12.9 28.98 19.36 48.36 19.36s35.46-6.45 48.36-19.36l16.64-16.64c12.9-12.9 19.36-28.98 19.36-48.36s-6.45-35.46-19.36-48.36l-16.64-16.64z"/>
+        </svg>
+    )
+}
+
 function ContactSection() {
     return (
     <section id="contact" className="py-16 md:py-24 bg-secondary">
@@ -499,8 +515,9 @@ function ContactSection() {
                 </div>
               </div>
             </div>
-            <div className="mt-8 h-64 rounded-lg overflow-hidden relative group">
-              <Image src="https://placehold.co/800x600.png" fill={true} alt="Map to Grow Media office" data-ai-hint="city map" className="object-cover transition-transform duration-500 group-hover:scale-105" />
+            <div className="mt-8 h-64 rounded-lg overflow-hidden relative group bg-muted/20 flex items-center justify-center p-4">
+              <WorldMap className="w-full h-full text-muted-foreground/40 opacity-50 group-hover:opacity-100 group-hover:text-primary/50 transition-all duration-500 transform group-hover:scale-110" />
+               <p className="absolute text-center font-bold text-foreground/80 text-lg">We're a global team!</p>
             </div>
           </div>
           <div className="bg-background p-6 md:p-8 rounded-lg transition-shadow duration-300 hover:shadow-xl">
