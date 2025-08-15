@@ -228,7 +228,28 @@ function PackagesSection() {
           "Instagram & Facebook Handling"
       ],
       isPopular: true,
-    }
+    },
+    {
+        type: 'service',
+        name: 'Premium',
+        price: '60,000',
+        period: '/month',
+        features: [
+          '6 Posts Per Week',
+          '6-7 Stories Per Week',
+          '3 Reel Per Week',
+          'Relevant Captions',
+          'Hashtag Strategy',
+          'Content Calendar (With Time & Date)',
+          'Ads Campaign Management',
+          'Apply Various Social Media Marketing Strategies',
+          'Update With Ads Reports',
+          'Update With Monthly Performance Report',
+          'Consistent Posting',
+          'Instagram & Facebook Handling',
+        ],
+        isPopular: false,
+      },
   ];
 
   return (
@@ -526,5 +547,7 @@ export default function Home() {
 
 
 
+
+    
 
     
