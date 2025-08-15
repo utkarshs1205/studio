@@ -189,6 +189,48 @@ function PackagesSection() {
     },
   ];
 
+    const socialPackages = [
+    {
+      type: "title",
+    },
+    {
+      type: "service",
+      name: "Basic",
+      price: "20,000",
+      period: "/month",
+      features: [
+        "2 Posts Per Week",
+        "2-3 Stories Per Week",
+        "1 Reel Per Week",
+        "Relevant Captions",
+        "Hashtag Strategy",
+        "Content Calendar (With Time & Date)",
+        "Consistent Posting",
+        "Instagram & Facebook Handling",
+      ],
+      isPopular: false,
+    },
+    {
+      type: "service",
+      name: "Intermediate",
+      price: "40,000",
+      period: "/month",
+      features: [
+          "6 Posts Per Week",
+          "6-7 Stories Per Week",
+          "3 Reel Per Week",
+          "Relevant Captions",
+          "Hashtag Strategy",
+          "Content Calendar (With Time & Date)",
+          "Ads Campaign Management",
+          "Update With Ads Reports",
+          "Consistent Posting",
+          "Instagram & Facebook Handling"
+      ],
+      isPopular: true,
+    }
+  ];
+
   return (
     <section id="packages" className="py-16 md:py-24 bg-secondary">
       <div className="container mx-auto px-4">
@@ -273,62 +315,12 @@ function PackagesSection() {
           <CarouselPrevious className="absolute left-0 -translate-x-1/2 md:-left-4 top-1/2 -translate-y-1/2 z-10" />
           <CarouselNext className="absolute right-0 translate-x-1/2 md:-right-4 top-1/2 -translate-y-1/2 z-10" />
         </Carousel>
-      </div>
-    </section>
-  );
-}
 
-function SocialMediaPackagesSection() {
-  const socialPackages = [
-    {
-      type: "title",
-    },
-    {
-      type: "service",
-      name: "Basic",
-      price: "20,000",
-      period: "/month",
-      features: [
-        "2 Posts Per Week",
-        "2-3 Stories Per Week",
-        "1 Reel Per Week",
-        "Relevant Captions",
-        "Hashtag Strategy",
-        "Content Calendar (With Time & Date)",
-        "Consistent Posting",
-        "Instagram & Facebook Handling",
-      ],
-      isPopular: false,
-    },
-    {
-      type: "service",
-      name: "Intermediate",
-      price: "40,000",
-      period: "/month",
-      features: [
-          "6 Posts Per Week",
-          "6-7 Stories Per Week",
-          "3 Reel Per Week",
-          "Relevant Captions",
-          "Hashtag Strategy",
-          "Content Calendar (With Time & Date)",
-          "Ads Campaign Management",
-          "Update With Ads Reports",
-          "Consistent Posting",
-          "Instagram & Facebook Handling"
-      ],
-      isPopular: true,
-    }
-  ];
-
-  return (
-    <section id="social-media-packages" className="py-16 md:py-24 bg-background">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground">Social Media Packages</h2>
-          <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mt-4">
-            Specific plans for your social media needs.
-          </p>
+        <div className="text-center mt-16 mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground">Social Media Packages</h2>
+            <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mt-4">
+                Specific plans for your social media needs.
+            </p>
         </div>
         <Carousel
           opts={{
@@ -524,7 +516,6 @@ export default function Home() {
       <ServicesSection />
       <ClientsSection />
       <PackagesSection />
-      <SocialMediaPackagesSection />
       <PlatformsSection />
       <ContactSection />
     </>
@@ -534,6 +525,7 @@ export default function Home() {
     
 
     
+
 
 
 
