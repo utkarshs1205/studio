@@ -364,12 +364,14 @@ function PackagesSection() {
                   </Card>
                   ) : pkg.type === 'title' ? (
                     <div className="relative rounded-lg bg-background group h-full flex flex-col items-center justify-center text-center p-4 aspect-[4/5] md:aspect-auto">
-                      <h2 className="text-xl md:text-3xl font-extrabold text-foreground tracking-tight">
-                        SOCIAL MEDIA
-                      </h2>
-                      <h2 className="text-xl md:text-3xl font-extrabold text-foreground tracking-tight mb-4">
-                        PACKAGES
-                      </h2>
+                      <div className="m-auto">
+                        <h2 className="text-xl md:text-3xl font-extrabold text-foreground tracking-tight">
+                          SOCIAL MEDIA
+                        </h2>
+                        <h2 className="text-xl md:text-3xl font-extrabold text-foreground tracking-tight">
+                          PACKAGES
+                        </h2>
+                      </div>
                     </div>
                   ) : null }
                 </div>
@@ -523,3 +525,6 @@ export default function Home() {
     
 
 
+
+
+    
