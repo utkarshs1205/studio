@@ -292,10 +292,10 @@ function PackagesSection() {
                         data-ai-hint="branding product packaging"
                       />
                       <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center text-center p-4">
-                        <h2 className="text-2xl md:text-3xl font-extrabold text-white tracking-tight">
+                        <h2 className="text-xl md:text-3xl font-extrabold text-white tracking-tight">
                           BRANDING
                         </h2>
-                        <h2 className="text-2xl md:text-3xl font-extrabold text-white tracking-tight mb-4">
+                        <h2 className="text-xl md:text-3xl font-extrabold text-white tracking-tight mb-4">
                           PACKAGES
                         </h2>
                         <div className="flex items-center space-x-2">
@@ -364,27 +364,27 @@ function PackagesSection() {
                     </div>
                   </Card>
                   ) : pkg.type === 'title' ? (
-                    <div className="relative rounded-lg overflow-hidden group h-full aspect-[4/5] md:aspect-auto">
+                    <div className="relative rounded-lg overflow-hidden group h-full aspect-[4/5.5] md:aspect-auto">
                       <Image 
-                        src={`https://placehold.co/800x1000.png`} 
+                        src={`https://placehold.co/800x1100.png`} 
                         alt="Social Media Packages" 
                         width={800}
-                        height={1000}
+                        height={1100}
                         className="w-full h-full object-cover"
                         data-ai-hint="social media collage"
                       />
                       <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center text-center p-4">
-                        <h2 className="text-2xl md:text-3xl font-extrabold text-white tracking-tight">
+                        <h2 className="text-xl md:text-3xl font-extrabold text-white tracking-tight">
                           SOCIAL MEDIA
                         </h2>
-                        <h2 className="text-2xl md:text-3xl font-extrabold text-white tracking-tight mb-4">
+                        <h2 className="text-xl md:text-3xl font-extrabold text-white tracking-tight mb-4">
                           PACKAGES
                         </h2>
                         <div className="flex items-center space-x-2">
                           <span className="text-3xl md:text-5xl font-bold text-white">GM</span>
                           <div className="border-l-2 border-white pl-2">
-                            <span className="text-sm md:text-base font-light text-white tracking-widest block">GROW</span>
-                            <span className="text-sm md:text-base font-light text-white tracking-widest block">MEDIA</span>
+                            <span className="text-xs md:text-base font-light text-white tracking-widest block">GROW</span>
+                            <span className="text-xs md:text-base font-light text-white tracking-widest block">MEDIA</span>
                           </div>
                         </div>
                       </div>
@@ -536,3 +536,6 @@ export default function Home() {
 
 
 
+
+
+    
