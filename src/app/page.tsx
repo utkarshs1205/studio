@@ -116,6 +116,8 @@ function ClientsSection() {
     { name: "Dan BRO", logo: "https://placehold.co/200x150.png", hint: "bakery logo" },
     { name: "Barbeque Nation", logo: "https://placehold.co/200x150.png", hint: "restaurant logo" },
     { name: "Ganga Aarti", logo: "https://placehold.co/200x150.png", hint: "fire ritual" },
+    { name: "FitLife Gym", logo: "https://placehold.co/200x150.png", hint: "fitness logo" },
+    { name: "Innovate Co", logo: "https://placehold.co/200x150.png", hint: "tech company logo" },
   ];
 
   return (
@@ -127,7 +129,7 @@ function ClientsSection() {
             We have worked for
           </p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center justify-items-center">
+        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-8 items-center justify-items-center">
           {clients.map(client => (
             <div key={client.name} className="flex flex-col items-center gap-4 text-center transition-transform duration-300 hover:scale-105">
               <div className="relative w-48 h-36 rounded-lg overflow-hidden bg-white shadow-md p-4 flex items-center justify-center">
