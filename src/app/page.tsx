@@ -4,7 +4,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { services, teamMembers } from "@/lib/data";
 import type { Service, TeamMember } from "@/lib/types";
@@ -80,6 +80,52 @@ function AboutSection() {
         </section>
     )
 }
+
+function TeamSection() {
+  return (
+    <section id="team" className="py-16 md:py-24">
+      <div className="container mx-auto px-4">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-foreground">Meet Our Team</h2>
+          <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mt-4">
+            The passionate minds behind your brand's success.
+          </p>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          {teamMembers.map((member: TeamMember) => (
+            <Card
+              key={member.name}
+              className={`text-center transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl ${
+                member.role === 'Founder, CEO' ? 'bg-secondary border-primary border-2 shadow-lg' : 'bg-background'
+              }`}
+            >
+              <CardHeader className="p-6">
+                <div className="relative w-32 h-32 mx-auto mb-4">
+                  <Image
+                    src={member.avatar}
+                    alt={member.name}
+                    width={128}
+                    height={128}
+                    className={`rounded-full object-cover border-4 ${
+                      member.role === 'Founder, CEO' ? 'border-primary' : 'border-secondary'
+                    }`}
+                    data-ai-hint="professional portrait"
+                  />
+                </div>
+                <CardTitle className="text-xl font-bold text-foreground">{member.name}</CardTitle>
+                <CardDescription className="text-primary font-semibold">{member.role}</CardDescription>
+              </CardHeader>
+              <CardContent className="p-6 pt-0">
+                <p className="text-muted-foreground">{member.bio}</p>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 
 function ServicesSection() {
   return (
@@ -530,6 +576,7 @@ export default function Home() {
     <>
       <HeroSection />
       <AboutSection />
+      <TeamSection />
       <ServicesSection />
       <ClientsSection />
       <PackagesSection />
@@ -538,3 +585,5 @@ export default function Home() {
     </>
   );
 }
+
+    

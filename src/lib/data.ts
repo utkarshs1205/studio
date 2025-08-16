@@ -1,8 +1,10 @@
+
 import { TrendingUp, PenTool, DollarSign, Users, BarChart2, Megaphone } from 'lucide-react';
 import type { Service, Testimonial, TeamMember, CaseStudy, BlogPost, NavItem } from './types';
 
 export const navItems: NavItem[] = [
   { title: 'About', href: '#about' },
+  { title: 'Team', href: '#team' },
   { title: 'Services', href: '#services' },
   { title: 'Clients', href: '#clients' },
   { title: 'Packages', href: '#packages' },
@@ -65,27 +67,39 @@ export const testimonials: Testimonial[] = [
 
 export const teamMembers: TeamMember[] = [
   {
-    name: 'Alex Martinez',
-    role: 'Founder & CEO',
-    bio: 'With over a decade of experience in digital marketing, Alex leads Grow Media with a passion for innovation and a commitment to client success.',
+    name: 'Nitin Kumar',
+    role: 'Founder, CEO',
+    bio: 'The visionary leader steering Grow Media towards new heights with passion and innovation.',
     avatar: 'https://placehold.co/400x400.png',
   },
   {
-    name: 'Emily Carter',
-    role: 'Head of Strategy',
-    bio: 'Emily is a master strategist who turns data into actionable insights. She crafts bespoke social media roadmaps that drive measurable results.',
+    name: 'Apoorva',
+    role: 'Creative Designer',
+    bio: 'Brings brands to life with stunning visuals and a keen eye for design.',
+    avatar: 'https://placehold.co/400x400.png',
+  },
+    {
+    name: 'Shreya',
+    role: 'Creative Designer',
+    bio: 'Crafts compelling visual narratives that captivate and engage audiences.',
     avatar: 'https://placehold.co/400x400.png',
   },
   {
-    name: 'David Lee',
-    role: 'Creative Director',
-    bio: 'David leads our creative team, ensuring every piece of content is not only beautiful but also strategically aligned with our clients\' goals.',
+    name: 'Dr. Aisha',
+    role: 'Influencer Marketing',
+    bio: 'Builds authentic connections between brands and influential voices.',
     avatar: 'https://placehold.co/400x400.png',
   },
   {
-    name: 'Olivia Nguyen',
-    role: 'Paid Ads Specialist',
-    bio: 'Olivia has a knack for optimizing ad campaigns to perfection, ensuring our clients get the most bang for their buck across all platforms.',
+    name: 'Shivam',
+    role: 'Production Team',
+    bio: 'Executes flawless campaigns and brings creative concepts to reality.',
+    avatar: 'https://placehold.co/400x400.png',
+  },
+    {
+    name: 'Himanshu',
+    role: 'Production Team',
+    bio: 'Manages the technical execution of projects, ensuring quality and timeliness.',
     avatar: 'https://placehold.co/400x400.png',
   },
 ];
@@ -158,3 +172,5 @@ export const blogPosts: BlogPost[] = [
 ];
 
 export const blogCategories = ['All', ...Array.from(new Set(blogPosts.map(p => p.category)))];
+
+    
