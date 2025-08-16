@@ -384,7 +384,7 @@ function PackagesSection() {
           <CarouselNext className="absolute right-0 translate-x-1/2 md:-right-4 top-1/2 -translate-y-1/2 z-10" />
         </Carousel>
 
-        <div className="text-center mt-16 mb-12">
+        <div className="text-center mt-12 mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-foreground">Social Media Packages</h2>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mt-4">
                 Specific plans for your social media needs.
@@ -434,10 +434,10 @@ function PackagesSection() {
                   ) : pkg.type === 'title' ? (
                     <div className="relative rounded-lg bg-background group h-full flex flex-col items-center justify-center text-center p-4 aspect-[4/5] md:aspect-auto">
                       <div className="m-auto">
-                        <h2 className="text-xl md:text-3xl font-extrabold text-foreground tracking-tight">
+                        <h2 className="text-lg sm:text-xl md:text-3xl font-extrabold text-foreground tracking-tight">
                           SOCIAL MEDIA
                         </h2>
-                        <h2 className="text-xl md:text-3xl font-extrabold text-foreground tracking-tight">
+                        <h2 className="text-lg sm:text-xl md:text-3xl font-extrabold text-foreground tracking-tight">
                           PACKAGES
                         </h2>
                       </div>
@@ -585,5 +585,3 @@ export default function Home() {
     </>
   );
 }
-
-    
