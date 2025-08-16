@@ -193,6 +193,9 @@ function ClientsSection() {
 function PackagesSection() {
   const packages = [
     {
+      type: "branding"
+    },
+    {
       type: "service",
       name: "Starter",
       price: "24,999",
@@ -582,7 +585,5 @@ export default function Home() {
     </>
   );
 }
-
-    
 
     
